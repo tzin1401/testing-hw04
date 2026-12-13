@@ -43,3 +43,23 @@ Mỗi case fail có `test-results/23120190_B-FR07-cart-<case>-chromium/test-fail
 ## 5. Kết luận
 
 Spec chạy hết 14 case, không lỗi cú pháp. 13 fail là các thiếu sót FR-06/FR-07/FR-23/FR-24 đã ghi trong recon; B07 xác nhận phần tính tiền hoạt động. Đủ điều kiện chuyển G4.
+
+## 6. G5 – sau khi fix review (2026-12-13)
+
+Lệnh: `npx playwright test tests/23120190_B-FR07-cart.spec.ts --project=chromium --reporter=line`
+Kết quả: **1 pass / 13 fail** (chỉ B07 pass), ~2,3 phút. Không đổi expected, không skip.
+
+| Finding | Đã làm | Trạng thái |
+|---|---|---|
+| BF-01 | B06 bỏ `click({ trial: true })`, click thật nút `-`; nếu nút disabled thì bỏ click và assert quantity vẫn `1` | Fixed |
+| BF-02 | B13 bỏ oracle cứng `min/step`, lặp `invalidQuantities` (0, -1, 1.5); chấp nhận HTML5 chặn hoặc JS clamp, cuối cùng assert mọi quantity trong giỏ là số nguyên `>= 1` | Fixed |
+| BF-03 | B02 chấp nhận 1 trong 3 feedback: nút `Đã thêm`, toast text, badge `1` trên header | Fixed |
+| BF-04 | B03 chuyển row count sang `expect.soft`, thêm soft assert quantity `2` và thành tiền `60,000,000 ₫` để giữ đủ evidence | Fixed |
+| BF-05 | B09/B10 dùng `waitForEvent('dialog', { timeout: 3000 })` thay vì đọc cờ ngay sau click | Fixed |
+| BF-06 | B12 scope badge vào link Giỏ hàng, không tìm text `2` toàn header | Fixed |
+
+Kết quả mới đáng chú ý:
+- B13 (sau khi loop đủ 3 giá trị): SUT nhận quantity `0`, tạo dòng giỏ với số lượng `0` và thành tiền `0 ₫` → fail đúng bug FR-06. Giá trị `1.5` bị HTML5 chặn.
+- B06: SUT không render nút `-` trong dòng giỏ → fail đúng bug FR-07.
+- B09/B10: không có dialog xác nhận; click `Xóa` xóa ngay → fail đúng bug FR-07/FR-23.
+- B02: click đầu tiên vẫn bị nuốt, không có feedback và giỏ rỗng → fail đúng bug FR-07.

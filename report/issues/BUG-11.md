@@ -1,6 +1,7 @@
 - **ID:** BUG-11 | **Feature:** B-FR07 | **Test case:** B14
 - **Phát hiện bởi:** AI-generated (spec) – sinh viên review
 - **Labels:** `type: bug`, `severity: minor`, `priority: P3`, `module: cart`, `status: new` _(severity/priority: đề xuất của AI, sinh viên review)_
+- **GitHub Issue:** [#11](https://github.com/tzin1401/testing-hw04/issues/11)
 
 ## Mô tả lỗi
 Header bảng giỏ sai tên cột so với SRS.

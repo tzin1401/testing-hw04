@@ -1,6 +1,7 @@
 - **ID:** BUG-15 | **Feature:** C-FR14 | **Test case:** C05, C06
 - **Phát hiện bởi:** AI-generated (spec) – sinh viên review
 - **Labels:** `type: bug`, `severity: major`, `priority: P1`, `module: admin`, `status: new` _(severity/priority: đề xuất của AI, sinh viên review)_
+- **GitHub Issue:** [#15](https://github.com/tzin1401/testing-hw04/issues/15)
 
 ## Mô tả lỗi
 Form không validate tên bắt buộc; backend lưu nguyên giá trị rỗng/khoảng trắng.

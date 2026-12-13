@@ -1,6 +1,7 @@
 - **ID:** BUG-07 | **Feature:** B-FR07 | **Test case:** B04, B05, B06
 - **Phát hiện bởi:** AI-generated (spec) – sinh viên review
 - **Labels:** `type: bug`, `severity: major`, `priority: P1`, `module: cart`, `status: new` _(severity/priority: đề xuất của AI, sinh viên review)_
+- **GitHub Issue:** [#7](https://github.com/tzin1401/testing-hw04/issues/7)
 
 ## Mô tả lỗi
 Bảng giỏ chỉ có nút Xóa, không có nút tăng/giảm số lượng.

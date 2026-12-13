@@ -1,6 +1,7 @@
 - **ID:** BUG-04 | **Feature:** A-FR02 | **Test case:** A12
 - **Phát hiện bởi:** AI-generated (spec) – sinh viên review
 - **Labels:** `type: bug`, `severity: critical`, `priority: P1`, `module: login`, `status: new` _(severity/priority: đề xuất của AI, sinh viên review)_
+- **GitHub Issue:** [#4](https://github.com/tzin1401/testing-hw04/issues/4)
 
 ## Mô tả lỗi
 Input mật khẩu không che ký tự; mật khẩu người dùng hiện rõ trên màn hình và đọc được từ `input.value`.

@@ -1,6 +1,7 @@
 - **ID:** BUG-13 | **Feature:** B-FR07 | **Test case:** B11
 - **Phát hiện bởi:** AI-generated (spec) – sinh viên review
 - **Labels:** `type: bug`, `severity: minor`, `priority: P2`, `module: cart`, `status: new` _(severity/priority: đề xuất của AI, sinh viên review)_
+- **GitHub Issue:** [#13](https://github.com/tzin1401/testing-hw04/issues/13)
 
 ## Mô tả lỗi
 Khi giỏ có sản phẩm, chỉ có link `← Mua tiếp`; không có `Tiếp tục mua sắm`.

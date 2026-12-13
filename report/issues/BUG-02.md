@@ -1,6 +1,7 @@
 - **ID:** BUG-02 | **Feature:** A-FR02 | **Test case:** A06
 - **Phát hiện bởi:** AI-generated (spec) – sinh viên review
 - **Labels:** `type: bug`, `severity: major`, `priority: P1`, `module: login`, `status: new` _(severity/priority: đề xuất của AI, sinh viên review)_
+- **GitHub Issue:** [#2](https://github.com/tzin1401/testing-hw04/issues/2)
 
 ## Mô tả lỗi
 Thời hạn khóa hardcode 180 giây, gấp 6 lần SRS.

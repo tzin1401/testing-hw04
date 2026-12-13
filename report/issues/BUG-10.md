@@ -1,6 +1,7 @@
 - **ID:** BUG-10 | **Feature:** B-FR07 | **Test case:** B01
 - **Phát hiện bởi:** AI-generated (spec) – sinh viên review
 - **Labels:** `type: bug`, `severity: minor`, `priority: P2`, `module: cart`, `status: new` _(severity/priority: đề xuất của AI, sinh viên review)_
+- **GitHub Issue:** [#10](https://github.com/tzin1401/testing-hw04/issues/10)
 
 ## Mô tả lỗi
 Giỏ trống chỉ có message và link, không có hình/icon minh họa.

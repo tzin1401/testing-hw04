@@ -468,4 +468,34 @@ Sinh viên 23120190. Quy tắc ghi: xem [`agent.md`](../agent.md) mục 1.
 
 ---
 
+## #17 – 2026-12-14 03:31 (giờ VN)
+- **AI tool:** OpenCode (DeepSeek V4.1 Flash Free)
+- **Bước / Feature:** Execute – X5 (bug report + GitHub Issues)
+- **Prompt:**
+  > Execute – X5: viết bug report từ các GENUINE_BUG đã xác nhận.
+  > Đọc docs/execution/summary.md, các file triage, report HTML, evidence.
+  > Tạo report/bug-report.md:
+  > 1. Bảng tổng: Bug ID | Feature | Requirement | Severity đề xuất | GitHub Issue | Trạng thái.
+  > 2. Mỗi bug:
+  >    - Title [BUG][Module] ...
+  >    - Requirement + test case ID.
+  >    - Environment: OS, browser, SUT commit, report path, timestamp.
+  >    - Preconditions + steps to reproduce.
+  >    - Expected (trích SRS) / Actual.
+  >    - Screenshot path trong evidence/bugs/<bug-id>/.
+  >    - Severity/priority đề xuất + lý do.
+  >    - GitHub issue body Markdown, sẵn sàng copy.
+  > Chỉ dùng bug có fail assertion + screenshot + tái hiện. Không bịa, không gộp bug khác nguyên nhân nếu chưa chắc.
+  > Không tạo Issue trên GitHub.
+  > Xong khi: mọi bug có body + screenshot; bảng khớp summary; không có bug "trên giấy".
+- **AI output:**
+  > - Tạo `report/bug-report.md` + 16 file `report/issues/BUG-01..16.md`: 16 bug từ 21 case fail, mỗi bug một nguyên nhân gốc.
+  > - Theo feature: A-FR02 4, B-FR07 10, C-FR14 2; severity: critical 2, major 9, minor 5.
+  > - Copy screenshot thật từ official run vào `evidence/bugs/BUG-xx/` (gồm 1 frame trace giỏ số lượng 0).
+  > - Tạo label `type/severity/priority/module/status` và 16 GitHub Issue (#1–#16) theo yêu cầu trực tiếp của sinh viên; mỗi issue có screenshot + SRS + steps + report link; để OPEN.
+  > - Cập nhật lại bảng bug report với link issue.
+- **Human review:** _(để trống – sinh viên tự điền)_
+
+---
+
 <!-- Entry mới thêm bên dưới -->

@@ -1,6 +1,7 @@
 - **ID:** BUG-03 | **Feature:** A-FR02 | **Test case:** A07
 - **Phát hiện bởi:** AI-generated (spec) – sinh viên review
 - **Labels:** `type: bug`, `severity: major`, `priority: P1`, `module: login`, `status: new` _(severity/priority: đề xuất của AI, sinh viên review)_
+- **GitHub Issue:** [#3](https://github.com/tzin1401/testing-hw04/issues/3)
 
 ## Mô tả lỗi
 Input email không có `type="email"` nên HTML5 không validate; form vẫn gửi request với email `abc`.

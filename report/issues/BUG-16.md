@@ -1,6 +1,7 @@
 - **ID:** BUG-16 | **Feature:** C-FR14 | **Test case:** C11
 - **Phát hiện bởi:** AI-generated (spec) – sinh viên review
 - **Labels:** `type: bug`, `severity: critical`, `priority: P0`, `module: admin`, `status: new` _(severity/priority: đề xuất của AI, sinh viên review)_
+- **GitHub Issue:** [#16](https://github.com/tzin1401/testing-hw04/issues/16)
 
 ## Mô tả lỗi
 API `/api/admin/*` và Admin UI không kiểm tra role; token user thường vẫn truy cập được.

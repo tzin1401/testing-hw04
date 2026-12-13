@@ -1,6 +1,7 @@
 - **ID:** BUG-01 | **Feature:** A-FR02 | **Test case:** A03, A13
 - **Phát hiện bởi:** AI-generated (spec) – sinh viên review
 - **Labels:** `type: bug`, `severity: major`, `priority: P1`, `module: login`, `status: new` _(severity/priority: đề xuất của AI, sinh viên review)_
+- **GitHub Issue:** [#1](https://github.com/tzin1401/testing-hw04/issues/1)
 
 ## Mô tả lỗi
 Mỗi lần đăng nhập sai, SUT cộng 2 vào `login_attempts` thay vì 1. Vì ngưỡng khóa là `>= 3`, tài khoản bị khóa chỉ sau 2 lần sai; lần đăng nhập đúng tiếp theo bị từ chối.

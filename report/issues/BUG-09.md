@@ -1,6 +1,7 @@
 - **ID:** BUG-09 | **Feature:** B-FR07 | **Test case:** B12
 - **Phát hiện bởi:** AI-generated (spec) – sinh viên review
 - **Labels:** `type: bug`, `severity: minor`, `priority: P2`, `module: cart`, `status: new` _(severity/priority: đề xuất của AI, sinh viên review)_
+- **GitHub Issue:** [#9](https://github.com/tzin1401/testing-hw04/issues/9)
 
 ## Mô tả lỗi
 Navbar không hiển thị số lượng sản phẩm trong giỏ.

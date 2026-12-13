@@ -1,6 +1,7 @@
 - **ID:** BUG-14 | **Feature:** B-FR07 | **Test case:** B13
 - **Phát hiện bởi:** AI-generated (spec) – sinh viên review
 - **Labels:** `type: bug`, `severity: major`, `priority: P1`, `module: cart`, `status: new` _(severity/priority: đề xuất của AI, sinh viên review)_
+- **GitHub Issue:** [#14](https://github.com/tzin1401/testing-hw04/issues/14)
 
 ## Mô tả lỗi
 Input số lượng không chặn 0; sản phẩm được thêm với số lượng 0 và thành tiền 0 ₫.

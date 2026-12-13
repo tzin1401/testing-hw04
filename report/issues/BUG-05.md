@@ -1,6 +1,7 @@
 - **ID:** BUG-05 | **Feature:** B-FR07 | **Test case:** B02
 - **Phát hiện bởi:** AI-generated (spec) – sinh viên review
 - **Labels:** `type: bug`, `severity: major`, `priority: P1`, `module: cart`, `status: new` _(severity/priority: đề xuất của AI, sinh viên review)_
+- **GitHub Issue:** [#5](https://github.com/tzin1401/testing-hw04/issues/5)
 
 ## Mô tả lỗi
 Lần click đầu trên nút Thêm vào giỏ hàng không có tác dụng; không có toast, badge hay đổi text.

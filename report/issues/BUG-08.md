@@ -1,6 +1,7 @@
 - **ID:** BUG-08 | **Feature:** B-FR07 | **Test case:** B09, B10
 - **Phát hiện bởi:** AI-generated (spec) – sinh viên review
 - **Labels:** `type: bug`, `severity: major`, `priority: P1`, `module: cart`, `status: new` _(severity/priority: đề xuất của AI, sinh viên review)_
+- **GitHub Issue:** [#8](https://github.com/tzin1401/testing-hw04/issues/8)
 
 ## Mô tả lỗi
 Nút Xóa thực hiện xóa ngay, không có dialog xác nhận.

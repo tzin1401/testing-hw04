@@ -1,0 +1,1450 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/home/zinn/zinn/testing/hw04/node_modules/.bin/playwright",
+      "test",
+      "tests/23120190_B-FR07-cart.spec.ts",
+      "--project=webkit",
+      "--reporter=html,json"
+    ],
+    "configFile": "/home/zinn/zinn/testing/hw04/playwright.config.ts",
+    "rootDir": "/home/zinn/zinn/testing/hw04/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "Run by": "23120190",
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/zinn/zinn/testing/hw04/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120190",
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/zinn/zinn/testing/hw04/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/home/zinn/zinn/testing/hw04/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120190",
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "/home/zinn/zinn/testing/hw04/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/home/zinn/zinn/testing/hw04/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120190",
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "/home/zinn/zinn/testing/hw04/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/zinn/zinn/testing/hw04/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120190",
+          "actualWorkers": 1
+        },
+        "name": "webkit",
+        "testDir": "/home/zinn/zinn/testing/hw04/tests",
+        "snapshotDir": "/home/zinn/zinn/testing/hw04/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:5173",
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "video": "off",
+          "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 2,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "webkit",
+          "screen": {
+            "width": 1792,
+            "height": 1120
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "webkit"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "23120190_B-FR07-cart.spec.ts",
+      "file": "23120190_B-FR07-cart.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "B01 Giỏ trống có message và hình minh họa",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:41:22.108Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 10767,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('main img, main svg')\nExpected: not \u001b[32m0\u001b[39m\nReceived: \u001b[31m0\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft not toHaveCount\" locator('main img, main svg') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('main img, main svg')\u001b[22m\n\u001b[2m    24 × locator resolved to 0 elements\u001b[22m\n\u001b[2m       - unexpected value \"0\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('main img, main svg')\nExpected: not \u001b[32m0\u001b[39m\nReceived: \u001b[31m0\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft not toHaveCount\" locator('main img, main svg') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('main img, main svg')\u001b[22m\n\u001b[2m    24 × locator resolved to 0 elements\u001b[22m\n\u001b[2m       - unexpected value \"0\"\u001b[22m\n\n    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:37:67",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                      "column": 67,
+                      "line": 37
+                    },
+                    "snippet": " \u001b[90m 35 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(expected\u001b[33m.\u001b[39mvisibleText))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 36 |\u001b[39m         \u001b[90m// SRS yêu cầu empty state có hình minh họa (img/svg).\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 37 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mlocator(\u001b[32m'main img, main svg'\u001b[39m))\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 38 |\u001b[39m         \u001b[36mawait\u001b[39m expect(\n \u001b[90m 39 |\u001b[39m           page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mlinkText) })\u001b[33m,\u001b[39m\n \u001b[90m 40 |\u001b[39m         )\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                        "column": 67,
+                        "line": 37
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('main img, main svg')\nExpected: not \u001b[32m0\u001b[39m\nReceived: \u001b[31m0\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft not toHaveCount\" locator('main img, main svg') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('main img, main svg')\u001b[22m\n\u001b[2m    24 × locator resolved to 0 elements\u001b[22m\n\u001b[2m       - unexpected value \"0\"\u001b[22m\n\n\n \u001b[90m 35 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(expected\u001b[33m.\u001b[39mvisibleText))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 36 |\u001b[39m         \u001b[90m// SRS yêu cầu empty state có hình minh họa (img/svg).\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 37 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mlocator(\u001b[32m'main img, main svg'\u001b[39m))\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 38 |\u001b[39m         \u001b[36mawait\u001b[39m expect(\n \u001b[90m 39 |\u001b[39m           page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mlinkText) })\u001b[33m,\u001b[39m\n \u001b[90m 40 |\u001b[39m         )\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:37:67\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:41:22.070Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:41:22.108Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B01-G-3dc11-có-message-và-hình-minh-họa-webkit/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B01-G-3dc11-có-message-và-hình-minh-họa-webkit/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B01-G-3dc11-có-message-và-hình-minh-họa-webkit/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                    "column": 67,
+                    "line": 37
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "e112f2aaf3cb2cc4d4b9-12524dbd58f28a93888c",
+          "file": "23120190_B-FR07-cart.spec.ts",
+          "line": 25,
+          "column": 3
+        },
+        {
+          "title": "B02 Click đầu tiên thêm sản phẩm và có feedback",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:41:33.714Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 13110,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('button', { name: 'Đã thêm' }).or(getByText(/Đã thêm|đã được thêm vào giỏ/i)).or(locator('header').getByText('1', { exact: true })).first()\nExpected: visible\nTimeout: 2000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('button', { name: 'Đã thêm' }).or(getByText(/Đã thêm|đã được thêm vào giỏ/i)).or(locator('header').getByText('1', { exact: true })).first() with timeout 2000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Đã thêm' }).or(getByText(/Đã thêm|đã được thêm vào giỏ/i)).or(locator('header').getByText('1', { exact: true })).first()\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('button', { name: 'Đã thêm' }).or(getByText(/Đã thêm|đã được thêm vào giỏ/i)).or(locator('header').getByText('1', { exact: true })).first()\nExpected: visible\nTimeout: 2000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('button', { name: 'Đã thêm' }).or(getByText(/Đã thêm|đã được thêm vào giỏ/i)).or(locator('header').getByText('1', { exact: true })).first() with timeout 2000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Đã thêm' }).or(getByText(/Đã thêm|đã được thêm vào giỏ/i)).or(locator('header').getByText('1', { exact: true })).first()\u001b[22m\n\n    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:53:37",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                      "column": 37,
+                      "line": 53
+                    },
+                    "snippet": " \u001b[90m 51 |\u001b[39m         \u001b[36mconst\u001b[39m badge \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'header'\u001b[39m)\u001b[33m.\u001b[39mgetByText(\u001b[32m'1'\u001b[39m\u001b[33m,\u001b[39m { exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 52 |\u001b[39m         \u001b[36mconst\u001b[39m feedback \u001b[33m=\u001b[39m cart\u001b[33m.\u001b[39maddedButton()\u001b[33m.\u001b[39mor(toast)\u001b[33m.\u001b[39mor(badge)\u001b[33m.\u001b[39mfirst()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 53 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(feedback)\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m2000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 54 |\u001b[39m         \u001b[36mawait\u001b[39m cart\u001b[33m.\u001b[39mopenCart()\u001b[33m;\u001b[39m\n \u001b[90m 55 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(cart\u001b[33m.\u001b[39mrows())\u001b[33m.\u001b[39mtoHaveCount(\u001b[33mNumber\u001b[39m(expected\u001b[33m.\u001b[39mrowCount))\u001b[33m;\u001b[39m\n \u001b[90m 56 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                        "column": 37,
+                        "line": 53
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('button', { name: 'Đã thêm' }).or(getByText(/Đã thêm|đã được thêm vào giỏ/i)).or(locator('header').getByText('1', { exact: true })).first()\nExpected: visible\nTimeout: 2000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('button', { name: 'Đã thêm' }).or(getByText(/Đã thêm|đã được thêm vào giỏ/i)).or(locator('header').getByText('1', { exact: true })).first() with timeout 2000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Đã thêm' }).or(getByText(/Đã thêm|đã được thêm vào giỏ/i)).or(locator('header').getByText('1', { exact: true })).first()\u001b[22m\n\n\n \u001b[90m 51 |\u001b[39m         \u001b[36mconst\u001b[39m badge \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'header'\u001b[39m)\u001b[33m.\u001b[39mgetByText(\u001b[32m'1'\u001b[39m\u001b[33m,\u001b[39m { exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 52 |\u001b[39m         \u001b[36mconst\u001b[39m feedback \u001b[33m=\u001b[39m cart\u001b[33m.\u001b[39maddedButton()\u001b[33m.\u001b[39mor(toast)\u001b[33m.\u001b[39mor(badge)\u001b[33m.\u001b[39mfirst()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 53 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(feedback)\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m2000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 54 |\u001b[39m         \u001b[36mawait\u001b[39m cart\u001b[33m.\u001b[39mopenCart()\u001b[33m;\u001b[39m\n \u001b[90m 55 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(cart\u001b[33m.\u001b[39mrows())\u001b[33m.\u001b[39mtoHaveCount(\u001b[33mNumber\u001b[39m(expected\u001b[33m.\u001b[39mrowCount))\u001b[33m;\u001b[39m\n \u001b[90m 56 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:53:37\u001b[22m"
+                    },
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                        "column": 40,
+                        "line": 55
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('tbody tr')\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m0\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveCount\" locator('tbody tr') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('tbody tr')\u001b[22m\n\u001b[2m    24 × locator resolved to 0 elements\u001b[22m\n\u001b[2m       - unexpected value \"0\"\u001b[22m\n\n\n \u001b[90m 53 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(feedback)\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m2000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 54 |\u001b[39m         \u001b[36mawait\u001b[39m cart\u001b[33m.\u001b[39mopenCart()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 55 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(cart\u001b[33m.\u001b[39mrows())\u001b[33m.\u001b[39mtoHaveCount(\u001b[33mNumber\u001b[39m(expected\u001b[33m.\u001b[39mrowCount))\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 56 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 57 |\u001b[39m       }\n \u001b[90m 58 |\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:55:40\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:41:33.679Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:41:33.714Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B02-C-31ec5-hêm-sản-phẩm-và-có-feedback-webkit/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B02-C-31ec5-hêm-sản-phẩm-và-có-feedback-webkit/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B02-C-31ec5-hêm-sản-phẩm-và-có-feedback-webkit/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                    "column": 37,
+                    "line": 53
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "e112f2aaf3cb2cc4d4b9-45350666e47e50028058",
+          "file": "23120190_B-FR07-cart.spec.ts",
+          "line": 25,
+          "column": 3
+        },
+        {
+          "title": "B03 Thêm cùng sản phẩm lần 2 tăng số lượng",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:41:47.760Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 36637,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('tbody tr')\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveCount\" locator('tbody tr') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('tbody tr')\u001b[22m\n\u001b[2m    24 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('tbody tr')\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveCount\" locator('tbody tr') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('tbody tr')\u001b[22m\n\u001b[2m    24 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n\n    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:66:40",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                      "column": 40,
+                      "line": 66
+                    },
+                    "snippet": " \u001b[90m 64 |\u001b[39m         \u001b[36mawait\u001b[39m cart\u001b[33m.\u001b[39mopenCart()\u001b[33m;\u001b[39m\n \u001b[90m 65 |\u001b[39m         \u001b[90m// SRS: cùng sản phẩm phải merge thành 1 dòng, số lượng 2.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 66 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(cart\u001b[33m.\u001b[39mrows())\u001b[33m.\u001b[39mtoHaveCount(\u001b[33mNumber\u001b[39m(expected\u001b[33m.\u001b[39mrowCount))\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 67 |\u001b[39m         \u001b[36mconst\u001b[39m mergedRow \u001b[33m=\u001b[39m cart\u001b[33m.\u001b[39mrow(\u001b[33mString\u001b[39m(data\u001b[33m.\u001b[39mproductName))\u001b[33m.\u001b[39mfirst()\u001b[33m;\u001b[39m\n \u001b[90m 68 |\u001b[39m         \u001b[36mawait\u001b[39m expect\n \u001b[90m 69 |\u001b[39m           \u001b[33m.\u001b[39msoft(mergedRow\u001b[33m.\u001b[39mlocator(\u001b[32m'td'\u001b[39m)\u001b[33m.\u001b[39mnth(\u001b[35m2\u001b[39m))"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                        "column": 40,
+                        "line": 66
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('tbody tr')\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveCount\" locator('tbody tr') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('tbody tr')\u001b[22m\n\u001b[2m    24 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n\n\n \u001b[90m 64 |\u001b[39m         \u001b[36mawait\u001b[39m cart\u001b[33m.\u001b[39mopenCart()\u001b[33m;\u001b[39m\n \u001b[90m 65 |\u001b[39m         \u001b[90m// SRS: cùng sản phẩm phải merge thành 1 dòng, số lượng 2.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 66 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(cart\u001b[33m.\u001b[39mrows())\u001b[33m.\u001b[39mtoHaveCount(\u001b[33mNumber\u001b[39m(expected\u001b[33m.\u001b[39mrowCount))\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 67 |\u001b[39m         \u001b[36mconst\u001b[39m mergedRow \u001b[33m=\u001b[39m cart\u001b[33m.\u001b[39mrow(\u001b[33mString\u001b[39m(data\u001b[33m.\u001b[39mproductName))\u001b[33m.\u001b[39mfirst()\u001b[33m;\u001b[39m\n \u001b[90m 68 |\u001b[39m         \u001b[36mawait\u001b[39m expect\n \u001b[90m 69 |\u001b[39m           \u001b[33m.\u001b[39msoft(mergedRow\u001b[33m.\u001b[39mlocator(\u001b[32m'td'\u001b[39m)\u001b[33m.\u001b[39mnth(\u001b[35m2\u001b[39m))\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:66:40\u001b[22m"
+                    },
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                        "column": 12,
+                        "line": 70
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).first().locator('td').nth(2)\nExpected: \u001b[32m\"2\"\u001b[39m\nReceived: \u001b[31m\"1\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveText\" locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).first().locator('td').nth(2) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).first().locator('td').nth(2)\u001b[22m\n\u001b[2m    24 × locator resolved to <td>1</td>\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n\n \u001b[90m 68 |\u001b[39m         \u001b[36mawait\u001b[39m expect\n \u001b[90m 69 |\u001b[39m           \u001b[33m.\u001b[39msoft(mergedRow\u001b[33m.\u001b[39mlocator(\u001b[32m'td'\u001b[39m)\u001b[33m.\u001b[39mnth(\u001b[35m2\u001b[39m))\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 70 |\u001b[39m           \u001b[33m.\u001b[39mtoHaveText(\u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mquantity))\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 71 |\u001b[39m         \u001b[36mawait\u001b[39m expect\n \u001b[90m 72 |\u001b[39m           \u001b[33m.\u001b[39msoft(mergedRow)\n \u001b[90m 73 |\u001b[39m           \u001b[33m.\u001b[39mtoContainText(\u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mlineTotal))\u001b[33m;\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:70:12\u001b[22m"
+                    },
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                        "column": 12,
+                        "line": 73
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).first()\nExpected substring: \u001b[32m\"\u001b[7m6\u001b[27m0,000,000 ₫\"\u001b[39m\nReceived string:    \u001b[31m\"\u001b[7miPhone 15 Pro Max30,000,000 ₫13\u001b[27m0,000,000 ₫\u001b[7mXóa\u001b[27m\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toContainText\" locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).first() with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).first()\u001b[22m\n\u001b[2m    24 × locator resolved to <tr class=\"border-b\">…</tr>\u001b[22m\n\u001b[2m       - unexpected value \"iPhone 15 Pro Max30,000,000 ₫130,000,000 ₫Xóa\"\u001b[22m\n\n\n \u001b[90m 71 |\u001b[39m         \u001b[36mawait\u001b[39m expect\n \u001b[90m 72 |\u001b[39m           \u001b[33m.\u001b[39msoft(mergedRow)\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 73 |\u001b[39m           \u001b[33m.\u001b[39mtoContainText(\u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mlineTotal))\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 74 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 75 |\u001b[39m       }\n \u001b[90m 76 |\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:73:12\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:41:47.724Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:41:47.760Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B03-T-f40d7-ản-phẩm-lần-2-tăng-số-lượng-webkit/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B03-T-f40d7-ản-phẩm-lần-2-tăng-số-lượng-webkit/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B03-T-f40d7-ản-phẩm-lần-2-tăng-số-lượng-webkit/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                    "column": 40,
+                    "line": 66
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "e112f2aaf3cb2cc4d4b9-f24e4ed5984cd994e7d7",
+          "file": "23120190_B-FR07-cart.spec.ts",
+          "line": 25,
+          "column": 3
+        },
+        {
+          "title": "B04 Nút + tăng số lượng",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:42:25.266Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5808,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '+', exact: true })\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '+', exact: true }) with timeout 3000ms\u001b[22m\n\u001b[2m  - waiting for locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '+', exact: true })\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '+', exact: true })\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '+', exact: true }) with timeout 3000ms\u001b[22m\n\u001b[2m  - waiting for locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '+', exact: true })\u001b[22m\n\n    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:86:28",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                      "column": 28,
+                      "line": 86
+                    },
+                    "snippet": " \u001b[90m 84 |\u001b[39m         \u001b[90m// SRS yêu cầu nút +/- trong bảng giỏ.\u001b[39m\n \u001b[90m 85 |\u001b[39m         \u001b[36mconst\u001b[39m plus \u001b[33m=\u001b[39m row\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'+'\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 86 |\u001b[39m         \u001b[36mawait\u001b[39m expect(plus)\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m3000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 87 |\u001b[39m         \u001b[36mawait\u001b[39m plus\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 88 |\u001b[39m         \u001b[36mawait\u001b[39m expect(row\u001b[33m.\u001b[39mlocator(\u001b[32m'td'\u001b[39m)\u001b[33m.\u001b[39mnth(\u001b[35m2\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\n \u001b[90m 89 |\u001b[39m           \u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mquantity)\u001b[33m,\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                        "column": 28,
+                        "line": 86
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '+', exact: true })\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '+', exact: true }) with timeout 3000ms\u001b[22m\n\u001b[2m  - waiting for locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '+', exact: true })\u001b[22m\n\n\n \u001b[90m 84 |\u001b[39m         \u001b[90m// SRS yêu cầu nút +/- trong bảng giỏ.\u001b[39m\n \u001b[90m 85 |\u001b[39m         \u001b[36mconst\u001b[39m plus \u001b[33m=\u001b[39m row\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'+'\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 86 |\u001b[39m         \u001b[36mawait\u001b[39m expect(plus)\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m3000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 87 |\u001b[39m         \u001b[36mawait\u001b[39m plus\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 88 |\u001b[39m         \u001b[36mawait\u001b[39m expect(row\u001b[33m.\u001b[39mlocator(\u001b[32m'td'\u001b[39m)\u001b[33m.\u001b[39mnth(\u001b[35m2\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\n \u001b[90m 89 |\u001b[39m           \u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mquantity)\u001b[33m,\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:86:28\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:42:25.232Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:42:25.266Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B04-Nút-tăng-số-lượng-webkit/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B04-Nút-tăng-số-lượng-webkit/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B04-Nút-tăng-số-lượng-webkit/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                    "column": 28,
+                    "line": 86
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "e112f2aaf3cb2cc4d4b9-f768dc4fc077afce93d8",
+          "file": "23120190_B-FR07-cart.spec.ts",
+          "line": 25,
+          "column": 3
+        },
+        {
+          "title": "B05 Nút - giảm số lượng",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:42:31.939Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5715,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '-', exact: true })\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '-', exact: true }) with timeout 3000ms\u001b[22m\n\u001b[2m  - waiting for locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '-', exact: true })\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '-', exact: true })\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '-', exact: true }) with timeout 3000ms\u001b[22m\n\u001b[2m  - waiting for locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '-', exact: true })\u001b[22m\n\n    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:102:29",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                      "column": 29,
+                      "line": 102
+                    },
+                    "snippet": " \u001b[90m 100 |\u001b[39m         \u001b[36mawait\u001b[39m expect(row)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 101 |\u001b[39m         \u001b[36mconst\u001b[39m minus \u001b[33m=\u001b[39m row\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'-'\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 102 |\u001b[39m         \u001b[36mawait\u001b[39m expect(minus)\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m3000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 103 |\u001b[39m         \u001b[36mawait\u001b[39m minus\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 104 |\u001b[39m         \u001b[36mawait\u001b[39m expect(row\u001b[33m.\u001b[39mlocator(\u001b[32m'td'\u001b[39m)\u001b[33m.\u001b[39mnth(\u001b[35m2\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\n \u001b[90m 105 |\u001b[39m           \u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mquantity)\u001b[33m,\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                        "column": 29,
+                        "line": 102
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '-', exact: true })\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '-', exact: true }) with timeout 3000ms\u001b[22m\n\u001b[2m  - waiting for locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '-', exact: true })\u001b[22m\n\n\n \u001b[90m 100 |\u001b[39m         \u001b[36mawait\u001b[39m expect(row)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 101 |\u001b[39m         \u001b[36mconst\u001b[39m minus \u001b[33m=\u001b[39m row\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'-'\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 102 |\u001b[39m         \u001b[36mawait\u001b[39m expect(minus)\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m3000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 103 |\u001b[39m         \u001b[36mawait\u001b[39m minus\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 104 |\u001b[39m         \u001b[36mawait\u001b[39m expect(row\u001b[33m.\u001b[39mlocator(\u001b[32m'td'\u001b[39m)\u001b[33m.\u001b[39mnth(\u001b[35m2\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\n \u001b[90m 105 |\u001b[39m           \u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mquantity)\u001b[33m,\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:102:29\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:42:31.909Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:42:31.939Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B05-Nút---giảm-số-lượng-webkit/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B05-Nút---giảm-số-lượng-webkit/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B05-Nút---giảm-số-lượng-webkit/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                    "column": 29,
+                    "line": 102
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "e112f2aaf3cb2cc4d4b9-3b631985d9caf1d68f5e",
+          "file": "23120190_B-FR07-cart.spec.ts",
+          "line": 25,
+          "column": 3
+        },
+        {
+          "title": "B06 Số lượng không giảm dưới 1",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:42:38.655Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5851,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '-', exact: true })\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '-', exact: true }) with timeout 3000ms\u001b[22m\n\u001b[2m  - waiting for locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '-', exact: true })\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '-', exact: true })\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '-', exact: true }) with timeout 3000ms\u001b[22m\n\u001b[2m  - waiting for locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '-', exact: true })\u001b[22m\n\n    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:119:29",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                      "column": 29,
+                      "line": 119
+                    },
+                    "snippet": " \u001b[90m 117 |\u001b[39m         \u001b[36mawait\u001b[39m expect(row)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 118 |\u001b[39m         \u001b[36mconst\u001b[39m minus \u001b[33m=\u001b[39m row\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'-'\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 119 |\u001b[39m         \u001b[36mawait\u001b[39m expect(minus)\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m3000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 120 |\u001b[39m         \u001b[90m// SRS cho phép disable hoặc click không đổi; click thật để kiểm cả 2.\u001b[39m\n \u001b[90m 121 |\u001b[39m         \u001b[36mif\u001b[39m (\u001b[33m!\u001b[39m(\u001b[36mawait\u001b[39m minus\u001b[33m.\u001b[39misDisabled())) {\n \u001b[90m 122 |\u001b[39m           \u001b[36mawait\u001b[39m minus\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                        "column": 29,
+                        "line": 119
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '-', exact: true })\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '-', exact: true }) with timeout 3000ms\u001b[22m\n\u001b[2m  - waiting for locator('tbody tr').filter({ hasText: 'iPhone 15 Pro Max' }).getByRole('button', { name: '-', exact: true })\u001b[22m\n\n\n \u001b[90m 117 |\u001b[39m         \u001b[36mawait\u001b[39m expect(row)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 118 |\u001b[39m         \u001b[36mconst\u001b[39m minus \u001b[33m=\u001b[39m row\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'-'\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 119 |\u001b[39m         \u001b[36mawait\u001b[39m expect(minus)\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m3000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 120 |\u001b[39m         \u001b[90m// SRS cho phép disable hoặc click không đổi; click thật để kiểm cả 2.\u001b[39m\n \u001b[90m 121 |\u001b[39m         \u001b[36mif\u001b[39m (\u001b[33m!\u001b[39m(\u001b[36mawait\u001b[39m minus\u001b[33m.\u001b[39misDisabled())) {\n \u001b[90m 122 |\u001b[39m           \u001b[36mawait\u001b[39m minus\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:119:29\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:42:38.612Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:42:38.655Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B06-Số-lượng-không-giảm-dưới-1-webkit/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B06-Số-lượng-không-giảm-dưới-1-webkit/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B06-Số-lượng-không-giảm-dưới-1-webkit/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                    "column": 29,
+                    "line": 119
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "e112f2aaf3cb2cc4d4b9-3fd79fdf26a2ba7949e0",
+          "file": "23120190_B-FR07-cart.spec.ts",
+          "line": 25,
+          "column": 3
+        },
+        {
+          "title": "B07 Thành tiền từng dòng bằng giá nhân số lượng",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:42:45.449Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2731,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:42:45.414Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:42:45.449Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e112f2aaf3cb2cc4d4b9-25cfd9adc1f61f725aae",
+          "file": "23120190_B-FR07-cart.spec.ts",
+          "line": 25,
+          "column": 3
+        },
+        {
+          "title": "B08 Tổng tiền đúng nhãn Tổng cộng",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:42:48.249Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 17606,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Tổng cộng')\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('Tổng cộng') with timeout 3000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Tổng cộng')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Tổng cộng')\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('Tổng cộng') with timeout 3000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Tổng cộng')\u001b[22m\n\n    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:161:56",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                      "column": 56,
+                      "line": 161
+                    },
+                    "snippet": " \u001b[90m 159 |\u001b[39m         \u001b[36mawait\u001b[39m cart\u001b[33m.\u001b[39mopenCart()\u001b[33m;\u001b[39m\n \u001b[90m 160 |\u001b[39m         \u001b[90m// SRS yêu cầu nhãn \"Tổng cộng\", không chấp nhận \"Tổng tạm tính\".\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 161 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'Tổng cộng'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible({\n \u001b[90m     |\u001b[39m                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 162 |\u001b[39m           timeout\u001b[33m:\u001b[39m \u001b[35m3000\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 163 |\u001b[39m         })\u001b[33m;\u001b[39m\n \u001b[90m 164 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'Tổng tạm tính'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                        "column": 56,
+                        "line": 161
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Tổng cộng')\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText('Tổng cộng') with timeout 3000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Tổng cộng')\u001b[22m\n\n\n \u001b[90m 159 |\u001b[39m         \u001b[36mawait\u001b[39m cart\u001b[33m.\u001b[39mopenCart()\u001b[33m;\u001b[39m\n \u001b[90m 160 |\u001b[39m         \u001b[90m// SRS yêu cầu nhãn \"Tổng cộng\", không chấp nhận \"Tổng tạm tính\".\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 161 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'Tổng cộng'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible({\n \u001b[90m     |\u001b[39m                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 162 |\u001b[39m           timeout\u001b[33m:\u001b[39m \u001b[35m3000\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 163 |\u001b[39m         })\u001b[33m;\u001b[39m\n \u001b[90m 164 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'Tổng tạm tính'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:161:56\u001b[22m"
+                    },
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                        "column": 60,
+                        "line": 164
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByText('Tổng tạm tính')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveCount\" getByText('Tổng tạm tính') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Tổng tạm tính')\u001b[22m\n\u001b[2m    24 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n\n \u001b[90m 162 |\u001b[39m           timeout\u001b[33m:\u001b[39m \u001b[35m3000\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 163 |\u001b[39m         })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 164 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'Tổng tạm tính'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 165 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mtotal)))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 166 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 167 |\u001b[39m       }\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:164:60\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:42:48.247Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:42:48.249Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B08-Tổng-tiền-đúng-nhãn-Tổng-cộng-webkit/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B08-Tổng-tiền-đúng-nhãn-Tổng-cộng-webkit/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B08-Tổng-tiền-đúng-nhãn-Tổng-cộng-webkit/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                    "column": 56,
+                    "line": 161
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "e112f2aaf3cb2cc4d4b9-8f3f06e63919470c8420",
+          "file": "23120190_B-FR07-cart.spec.ts",
+          "line": 25,
+          "column": 3
+        },
+        {
+          "title": "B09 Hủy dialog xóa thì sản phẩm còn",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:43:06.625Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 8604,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBeNull\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBeNull\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m\n    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:182:33",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                      "column": 33,
+                      "line": 182
+                    },
+                    "snippet": " \u001b[90m 180 |\u001b[39m         )\u001b[33m;\u001b[39m\n \u001b[90m 181 |\u001b[39m         \u001b[90m// Dialog phải xuất hiện; khi hủy, dòng phải còn.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 182 |\u001b[39m         expect\u001b[33m.\u001b[39msoft(dialog)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBeNull()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 183 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(cart\u001b[33m.\u001b[39mrows())\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m3000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 184 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 185 |\u001b[39m       }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                        "column": 33,
+                        "line": 182
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBeNull\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m\n\n \u001b[90m 180 |\u001b[39m         )\u001b[33m;\u001b[39m\n \u001b[90m 181 |\u001b[39m         \u001b[90m// Dialog phải xuất hiện; khi hủy, dòng phải còn.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 182 |\u001b[39m         expect\u001b[33m.\u001b[39msoft(dialog)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBeNull()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 183 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(cart\u001b[33m.\u001b[39mrows())\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m3000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 184 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 185 |\u001b[39m       }\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:182:33\u001b[22m"
+                    },
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                        "column": 40,
+                        "line": 183
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('tbody tr')\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m0\u001b[39m\nTimeout:  3000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveCount\" locator('tbody tr') with timeout 3000ms\u001b[22m\n\u001b[2m  - waiting for locator('tbody tr')\u001b[22m\n\u001b[2m    10 × locator resolved to 0 elements\u001b[22m\n\u001b[2m       - unexpected value \"0\"\u001b[22m\n\n\n \u001b[90m 181 |\u001b[39m         \u001b[90m// Dialog phải xuất hiện; khi hủy, dòng phải còn.\u001b[39m\n \u001b[90m 182 |\u001b[39m         expect\u001b[33m.\u001b[39msoft(dialog)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBeNull()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 183 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(cart\u001b[33m.\u001b[39mrows())\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m3000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 184 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 185 |\u001b[39m       }\n \u001b[90m 186 |\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:183:40\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:43:06.592Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:43:06.625Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B09-Hủy-dialog-xóa-thì-sản-phẩm-còn-webkit/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B09-Hủy-dialog-xóa-thì-sản-phẩm-còn-webkit/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B09-Hủy-dialog-xóa-thì-sản-phẩm-còn-webkit/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                    "column": 33,
+                    "line": 182
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "e112f2aaf3cb2cc4d4b9-914fb9b9f9f0d3ca44b5",
+          "file": "23120190_B-FR07-cart.spec.ts",
+          "line": 25,
+          "column": 3
+        },
+        {
+          "title": "B10 Đồng ý dialog xóa thì sản phẩm mất",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:43:16.181Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5880,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBeNull\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBeNull\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m\n    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:199:33",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                      "column": 33,
+                      "line": 199
+                    },
+                    "snippet": " \u001b[90m 197 |\u001b[39m           \u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 198 |\u001b[39m         )\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 199 |\u001b[39m         expect\u001b[33m.\u001b[39msoft(dialog)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBeNull()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 200 |\u001b[39m         \u001b[36mawait\u001b[39m expect(cart\u001b[33m.\u001b[39mrows())\u001b[33m.\u001b[39mtoHaveCount(\u001b[33mNumber\u001b[39m(expected\u001b[33m.\u001b[39mcount))\u001b[33m;\u001b[39m\n \u001b[90m 201 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39memptyText)))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 202 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                        "column": 33,
+                        "line": 199
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBeNull\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m\n\n \u001b[90m 197 |\u001b[39m           \u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 198 |\u001b[39m         )\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 199 |\u001b[39m         expect\u001b[33m.\u001b[39msoft(dialog)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBeNull()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 200 |\u001b[39m         \u001b[36mawait\u001b[39m expect(cart\u001b[33m.\u001b[39mrows())\u001b[33m.\u001b[39mtoHaveCount(\u001b[33mNumber\u001b[39m(expected\u001b[33m.\u001b[39mcount))\u001b[33m;\u001b[39m\n \u001b[90m 201 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39memptyText)))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 202 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:199:33\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:43:16.135Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:43:16.181Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B10-Đồng-ý-dialog-xóa-thì-sản-phẩm-mất-webkit/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B10-Đồng-ý-dialog-xóa-thì-sản-phẩm-mất-webkit/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B10-Đồng-ý-dialog-xóa-thì-sản-phẩm-mất-webkit/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                    "column": 33,
+                    "line": 199
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "e112f2aaf3cb2cc4d4b9-ef0e80f2b18ae08c22df",
+          "file": "23120190_B-FR07-cart.spec.ts",
+          "line": 25,
+          "column": 3
+        },
+        {
+          "title": "B11 Nút Tiếp tục mua sắm về trang chủ",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:43:22.910Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5784,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: 'Tiếp tục mua sắm' })\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('link', { name: 'Tiếp tục mua sắm' }) with timeout 3000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: 'Tiếp tục mua sắm' })\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: 'Tiếp tục mua sắm' })\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('link', { name: 'Tiếp tục mua sắm' }) with timeout 3000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: 'Tiếp tục mua sắm' })\u001b[22m\n\n    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:213:36",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                      "column": 36,
+                      "line": 213
+                    },
+                    "snippet": " \u001b[90m 211 |\u001b[39m           name\u001b[33m:\u001b[39m \u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mlinkText)\u001b[33m,\u001b[39m\n \u001b[90m 212 |\u001b[39m         })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 213 |\u001b[39m         \u001b[36mawait\u001b[39m expect(continueLink)\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m3000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 214 |\u001b[39m         \u001b[36mawait\u001b[39m continueLink\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 215 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/\\/$/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 216 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                        "column": 36,
+                        "line": 213
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: 'Tiếp tục mua sắm' })\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('link', { name: 'Tiếp tục mua sắm' }) with timeout 3000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: 'Tiếp tục mua sắm' })\u001b[22m\n\n\n \u001b[90m 211 |\u001b[39m           name\u001b[33m:\u001b[39m \u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mlinkText)\u001b[33m,\u001b[39m\n \u001b[90m 212 |\u001b[39m         })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 213 |\u001b[39m         \u001b[36mawait\u001b[39m expect(continueLink)\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m3000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 214 |\u001b[39m         \u001b[36mawait\u001b[39m continueLink\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 215 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/\\/$/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 216 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:213:36\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:43:22.876Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:43:22.910Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B11-Nút-Tiếp-tục-mua-sắm-về-trang-chủ-webkit/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B11-Nút-Tiếp-tục-mua-sắm-về-trang-chủ-webkit/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B11-Nút-Tiếp-tục-mua-sắm-về-trang-chủ-webkit/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                    "column": 36,
+                    "line": 213
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "e112f2aaf3cb2cc4d4b9-8a92c00d2bc3d77cf1f3",
+          "file": "23120190_B-FR07-cart.spec.ts",
+          "line": 25,
+          "column": 3
+        },
+        {
+          "title": "B12 Badge số lượng trên navbar",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:43:29.784Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 12583,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('header').getByRole('link', { name: /Giỏ hàng/ }).getByText('2', { exact: true })\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m0\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveCount\" locator('header').getByRole('link', { name: /Giỏ hàng/ }).getByText('2', { exact: true }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('header').getByRole('link', { name: /Giỏ hàng/ }).getByText('2', { exact: true })\u001b[22m\n\u001b[2m    24 × locator resolved to 0 elements\u001b[22m\n\u001b[2m       - unexpected value \"0\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('header').getByRole('link', { name: /Giỏ hàng/ }).getByText('2', { exact: true })\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m0\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveCount\" locator('header').getByRole('link', { name: /Giỏ hàng/ }).getByText('2', { exact: true }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('header').getByRole('link', { name: /Giỏ hàng/ }).getByText('2', { exact: true })\u001b[22m\n\u001b[2m    24 × locator resolved to 0 elements\u001b[22m\n\u001b[2m       - unexpected value \"0\"\u001b[22m\n\n    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:224:12",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                      "column": 12,
+                      "line": 224
+                    },
+                    "snippet": " \u001b[90m 222 |\u001b[39m         \u001b[36mawait\u001b[39m cart\u001b[33m.\u001b[39maddUntilFeedback()\u001b[33m;\u001b[39m\n \u001b[90m 223 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(cart\u001b[33m.\u001b[39mcartLink()\u001b[33m.\u001b[39mgetByText(\u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mbadgeText)\u001b[33m,\u001b[39m { exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m }))\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 224 |\u001b[39m           \u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 225 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 226 |\u001b[39m       }\n \u001b[90m 227 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                        "column": 12,
+                        "line": 224
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('header').getByRole('link', { name: /Giỏ hàng/ }).getByText('2', { exact: true })\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m0\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveCount\" locator('header').getByRole('link', { name: /Giỏ hàng/ }).getByText('2', { exact: true }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('header').getByRole('link', { name: /Giỏ hàng/ }).getByText('2', { exact: true })\u001b[22m\n\u001b[2m    24 × locator resolved to 0 elements\u001b[22m\n\u001b[2m       - unexpected value \"0\"\u001b[22m\n\n\n \u001b[90m 222 |\u001b[39m         \u001b[36mawait\u001b[39m cart\u001b[33m.\u001b[39maddUntilFeedback()\u001b[33m;\u001b[39m\n \u001b[90m 223 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(cart\u001b[33m.\u001b[39mcartLink()\u001b[33m.\u001b[39mgetByText(\u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mbadgeText)\u001b[33m,\u001b[39m { exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m }))\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 224 |\u001b[39m           \u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 225 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 226 |\u001b[39m       }\n \u001b[90m 227 |\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:224:12\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:43:29.756Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:43:29.784Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B12-Badge-số-lượng-trên-navbar-webkit/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B12-Badge-số-lượng-trên-navbar-webkit/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B12-Badge-số-lượng-trên-navbar-webkit/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                    "column": 12,
+                    "line": 224
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "e112f2aaf3cb2cc4d4b9-6bfecff1c997231e8b94",
+          "file": "23120190_B-FR07-cart.spec.ts",
+          "line": 25,
+          "column": 3
+        },
+        {
+          "title": "B13 Quantity 0 âm thập phân bị chặn",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:43:43.303Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 11,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5451,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:261:12",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                      "column": 12,
+                      "line": 261
+                    },
+                    "snippet": " \u001b[90m 259 |\u001b[39m         expect\n \u001b[90m 260 |\u001b[39m           \u001b[33m.\u001b[39msoft(quantities\u001b[33m.\u001b[39mevery((value) \u001b[33m=>\u001b[39m \u001b[33mNumber\u001b[39m\u001b[33m.\u001b[39misInteger(value) \u001b[33m&&\u001b[39m value \u001b[33m>=\u001b[39m \u001b[35m1\u001b[39m))\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 261 |\u001b[39m           \u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 262 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 263 |\u001b[39m       }\n \u001b[90m 264 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                        "column": 12,
+                        "line": 261
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n \u001b[90m 259 |\u001b[39m         expect\n \u001b[90m 260 |\u001b[39m           \u001b[33m.\u001b[39msoft(quantities\u001b[33m.\u001b[39mevery((value) \u001b[33m=>\u001b[39m \u001b[33mNumber\u001b[39m\u001b[33m.\u001b[39misInteger(value) \u001b[33m&&\u001b[39m value \u001b[33m>=\u001b[39m \u001b[35m1\u001b[39m))\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 261 |\u001b[39m           \u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 262 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 263 |\u001b[39m       }\n \u001b[90m 264 |\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:261:12\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:43:43.268Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:43:43.303Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B13-Quantity-0-âm-thập-phân-bị-chặn-webkit/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B13-Quantity-0-âm-thập-phân-bị-chặn-webkit/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B13-Quantity-0-âm-thập-phân-bị-chặn-webkit/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                    "column": 12,
+                    "line": 261
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "e112f2aaf3cb2cc4d4b9-1027c134edf4e95af63d",
+          "file": "23120190_B-FR07-cart.spec.ts",
+          "line": 25,
+          "column": 3
+        },
+        {
+          "title": "B14 Tiêu đề cột đúng SRS",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:43:49.854Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 2970,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 1\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[2m    \"Sản phẩm\",\u001b[22m\n\u001b[32m-   \"Đơn giá\",\u001b[39m\n\u001b[31m+   \"Giá\",\u001b[39m\n\u001b[2m    \"Số lượng\",\u001b[22m\n\u001b[2m    \"Thành tiền\",\u001b[22m\n\u001b[2m    \"Thao tác\",\u001b[22m\n\u001b[2m  ]\u001b[22m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 1\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[2m    \"Sản phẩm\",\u001b[22m\n\u001b[32m-   \"Đơn giá\",\u001b[39m\n\u001b[31m+   \"Giá\",\u001b[39m\n\u001b[2m    \"Số lượng\",\u001b[22m\n\u001b[2m    \"Thành tiền\",\u001b[22m\n\u001b[2m    \"Thao tác\",\u001b[22m\n\u001b[2m  ]\u001b[22m\n    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:271:30",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                      "column": 30,
+                      "line": 271
+                    },
+                    "snippet": " \u001b[90m 269 |\u001b[39m         \u001b[36mawait\u001b[39m cart\u001b[33m.\u001b[39mopenCart()\u001b[33m;\u001b[39m\n \u001b[90m 270 |\u001b[39m         \u001b[36mconst\u001b[39m headers \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m cart\u001b[33m.\u001b[39mheaders()\u001b[33m.\u001b[39mallInnerTexts()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 271 |\u001b[39m         expect\u001b[33m.\u001b[39msoft(headers)\u001b[33m.\u001b[39mtoEqual(expected\u001b[33m.\u001b[39mheaders)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 272 |\u001b[39m         \u001b[36mawait\u001b[39m expect(cart\u001b[33m.\u001b[39mheaders())\u001b[33m.\u001b[39mtoHaveCount(\u001b[33mNumber\u001b[39m(expected\u001b[33m.\u001b[39mcount))\u001b[33m;\u001b[39m\n \u001b[90m 273 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 274 |\u001b[39m       }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                        "column": 30,
+                        "line": 271
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 1\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[2m    \"Sản phẩm\",\u001b[22m\n\u001b[32m-   \"Đơn giá\",\u001b[39m\n\u001b[31m+   \"Giá\",\u001b[39m\n\u001b[2m    \"Số lượng\",\u001b[22m\n\u001b[2m    \"Thành tiền\",\u001b[22m\n\u001b[2m    \"Thao tác\",\u001b[22m\n\u001b[2m  ]\u001b[22m\n\n \u001b[90m 269 |\u001b[39m         \u001b[36mawait\u001b[39m cart\u001b[33m.\u001b[39mopenCart()\u001b[33m;\u001b[39m\n \u001b[90m 270 |\u001b[39m         \u001b[36mconst\u001b[39m headers \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m cart\u001b[33m.\u001b[39mheaders()\u001b[33m.\u001b[39mallInnerTexts()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 271 |\u001b[39m         expect\u001b[33m.\u001b[39msoft(headers)\u001b[33m.\u001b[39mtoEqual(expected\u001b[33m.\u001b[39mheaders)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 272 |\u001b[39m         \u001b[36mawait\u001b[39m expect(cart\u001b[33m.\u001b[39mheaders())\u001b[33m.\u001b[39mtoHaveCount(\u001b[33mNumber\u001b[39m(expected\u001b[33m.\u001b[39mcount))\u001b[33m;\u001b[39m\n \u001b[90m 273 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 274 |\u001b[39m       }\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts:271:30\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:43:49.814Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:43:49.854Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B14-Tiêu-đề-cột-đúng-SRS-webkit/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B14-Tiêu-đề-cột-đúng-SRS-webkit/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_B-FR07-cart-B14-Tiêu-đề-cột-đúng-SRS-webkit/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/tests/23120190_B-FR07-cart.spec.ts",
+                    "column": 30,
+                    "line": 271
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "e112f2aaf3cb2cc4d4b9-66ab8171dfa9a44e66e0",
+          "file": "23120190_B-FR07-cart.spec.ts",
+          "line": 25,
+          "column": 3
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-13T19:41:21.307Z",
+    "duration": 151774.734,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 13,
+    "flaky": 0
+  }
+}

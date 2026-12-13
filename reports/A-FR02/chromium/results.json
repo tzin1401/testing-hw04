@@ -1,0 +1,1106 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/home/zinn/zinn/testing/hw04/node_modules/.bin/playwright",
+      "test",
+      "tests/23120190_A-FR02-login.spec.ts",
+      "--project=chromium",
+      "--reporter=html,json"
+    ],
+    "configFile": "/home/zinn/zinn/testing/hw04/playwright.config.ts",
+    "rootDir": "/home/zinn/zinn/testing/hw04/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "Run by": "23120190",
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/zinn/zinn/testing/hw04/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120190",
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/zinn/zinn/testing/hw04/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/home/zinn/zinn/testing/hw04/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120190",
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "/home/zinn/zinn/testing/hw04/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/home/zinn/zinn/testing/hw04/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120190",
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "/home/zinn/zinn/testing/hw04/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/zinn/zinn/testing/hw04/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120190",
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "/home/zinn/zinn/testing/hw04/tests",
+        "snapshotDir": "/home/zinn/zinn/testing/hw04/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:5173",
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "video": "off",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "23120190_A-FR02-login.spec.ts",
+      "file": "23120190_A-FR02-login.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "A01 Đăng nhập đúng trả token và chuyển trang chủ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:30:35.433Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 617,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:30:35.396Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:30:35.433Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-32818938e1ef62b13717",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A02 Sai mật khẩu 1 lần chưa khóa",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:30:36.107Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 557,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:30:36.105Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:30:36.107Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-c9d579ec62d0271fc54c",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A03 Sai mật khẩu 2 lần vẫn chưa khóa",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:30:36.669Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 10595,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/$/\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:5173/login\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    24 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://127.0.0.1:5173/login\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/$/\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:5173/login\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    24 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://127.0.0.1:5173/login\"\u001b[22m\n\n    at LoginPage.expectLoggedIn (/home/zinn/zinn/testing/hw04/pages/LoginPage.ts:46:29)\n    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:57:21",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/pages/LoginPage.ts",
+                      "column": 29,
+                      "line": 46
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39m../pages/LoginPage.ts:46\n\n \u001b[90m 44 |\u001b[39m\n \u001b[90m 45 |\u001b[39m   \u001b[36masync\u001b[39m expectLoggedIn(greeting\u001b[33m:\u001b[39m string)\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 46 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/\\/$/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 47 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(\u001b[32m'header'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(greeting)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m   }\n \u001b[90m 49 |\u001b[39m }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/pages/LoginPage.ts",
+                        "column": 29,
+                        "line": 46
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/$/\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:5173/login\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    24 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://127.0.0.1:5173/login\"\u001b[22m\n\n\n\u001b[90m   at \u001b[39m../pages/LoginPage.ts:46\n\n \u001b[90m 44 |\u001b[39m\n \u001b[90m 45 |\u001b[39m   \u001b[36masync\u001b[39m expectLoggedIn(greeting\u001b[33m:\u001b[39m string)\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 46 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/\\/$/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 47 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(\u001b[32m'header'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(greeting)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m   }\n \u001b[90m 49 |\u001b[39m }\n\u001b[2m    at LoginPage.expectLoggedIn (/home/zinn/zinn/testing/hw04/pages/LoginPage.ts:46:29)\u001b[22m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:57:21\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:30:36.667Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:30:36.669Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A03-Sai-mật-khẩu-2-lần-vẫn-chưa-khóa-chromium/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A03-Sai-mật-khẩu-2-lần-vẫn-chưa-khóa-chromium/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A03-Sai-mật-khẩu-2-lần-vẫn-chưa-khóa-chromium/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/pages/LoginPage.ts",
+                    "column": 29,
+                    "line": 46
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-471633d497ba4eca562f",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A04 Sai lần thứ 3 khóa tài khoản",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:30:48.008Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 711,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:30:47.974Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:30:48.008Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-1c6c93a95c97f214fdd7",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A05 Đúng mật khẩu trong lúc khóa bị từ chối",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:30:48.774Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 603,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:30:48.771Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:30:48.774Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-1f8df2cb2aceb6fb4846",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A06 Hết 30 giây đăng nhập lại thành công",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:30:49.382Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 43732,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/$/\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:5173/login\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    24 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://127.0.0.1:5173/login\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/$/\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:5173/login\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    24 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://127.0.0.1:5173/login\"\u001b[22m\n\n    at LoginPage.expectLoggedIn (/home/zinn/zinn/testing/hw04/pages/LoginPage.ts:46:29)\n    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:98:21",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/pages/LoginPage.ts",
+                      "column": 29,
+                      "line": 46
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39m../pages/LoginPage.ts:46\n\n \u001b[90m 44 |\u001b[39m\n \u001b[90m 45 |\u001b[39m   \u001b[36masync\u001b[39m expectLoggedIn(greeting\u001b[33m:\u001b[39m string)\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 46 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/\\/$/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 47 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(\u001b[32m'header'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(greeting)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m   }\n \u001b[90m 49 |\u001b[39m }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/pages/LoginPage.ts",
+                        "column": 29,
+                        "line": 46
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/$/\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:5173/login\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    24 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://127.0.0.1:5173/login\"\u001b[22m\n\n\n\u001b[90m   at \u001b[39m../pages/LoginPage.ts:46\n\n \u001b[90m 44 |\u001b[39m\n \u001b[90m 45 |\u001b[39m   \u001b[36masync\u001b[39m expectLoggedIn(greeting\u001b[33m:\u001b[39m string)\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 46 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/\\/$/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 47 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(\u001b[32m'header'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(greeting)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m   }\n \u001b[90m 49 |\u001b[39m }\n\u001b[2m    at LoginPage.expectLoggedIn (/home/zinn/zinn/testing/hw04/pages/LoginPage.ts:46:29)\u001b[22m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:98:21\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:30:49.380Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:30:49.382Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A06--410f1-ây-đăng-nhập-lại-thành-công-chromium/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A06--410f1-ây-đăng-nhập-lại-thành-công-chromium/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A06--410f1-ây-đăng-nhập-lại-thành-công-chromium/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/pages/LoginPage.ts",
+                    "column": 29,
+                    "line": 46
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-53d711a7ddbb810e41d1",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A07 Email sai format bị chặn, không gửi request",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:31:34.167Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 10536,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form input').first()\nExpected: \u001b[32m\"email\"\u001b[39m\nReceived: \u001b[31m\"text\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveAttribute\" locator('form input').first() with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('form input').first()\u001b[22m\n\u001b[2m    24 × locator resolved to <input value=\"\" required=\"\" type=\"text\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"text\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form input').first()\nExpected: \u001b[32m\"email\"\u001b[39m\nReceived: \u001b[31m\"text\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveAttribute\" locator('form input').first() with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('form input').first()\u001b[22m\n\u001b[2m    24 × locator resolved to <input value=\"\" required=\"\" type=\"text\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"text\"\u001b[22m\n\n    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:103:47",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts",
+                      "column": 47,
+                      "line": 103
+                    },
+                    "snippet": " \u001b[90m 101 |\u001b[39m\n \u001b[90m 102 |\u001b[39m       \u001b[36mcase\u001b[39m \u001b[32m'A07'\u001b[39m\u001b[33m:\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 103 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(login\u001b[33m.\u001b[39memailInput())\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'type'\u001b[39m\u001b[33m,\u001b[39m \u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mfieldType))\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 104 |\u001b[39m         \u001b[36mawait\u001b[39m login\u001b[33m.\u001b[39mlogin(data\u001b[33m.\u001b[39memail\u001b[33m,\u001b[39m data\u001b[33m.\u001b[39mpassword)\u001b[33m;\u001b[39m\n \u001b[90m 105 |\u001b[39m         \u001b[90m// Không chờ response: browser phải chặn submit nên request count là oracle.\u001b[39m\n \u001b[90m 106 |\u001b[39m         expect(loginRequests)\u001b[33m.\u001b[39mtoBe(expected\u001b[33m.\u001b[39mloginRequestCount)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts",
+                        "column": 47,
+                        "line": 103
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form input').first()\nExpected: \u001b[32m\"email\"\u001b[39m\nReceived: \u001b[31m\"text\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveAttribute\" locator('form input').first() with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('form input').first()\u001b[22m\n\u001b[2m    24 × locator resolved to <input value=\"\" required=\"\" type=\"text\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"text\"\u001b[22m\n\n\n \u001b[90m 101 |\u001b[39m\n \u001b[90m 102 |\u001b[39m       \u001b[36mcase\u001b[39m \u001b[32m'A07'\u001b[39m\u001b[33m:\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 103 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(login\u001b[33m.\u001b[39memailInput())\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'type'\u001b[39m\u001b[33m,\u001b[39m \u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mfieldType))\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 104 |\u001b[39m         \u001b[36mawait\u001b[39m login\u001b[33m.\u001b[39mlogin(data\u001b[33m.\u001b[39memail\u001b[33m,\u001b[39m data\u001b[33m.\u001b[39mpassword)\u001b[33m;\u001b[39m\n \u001b[90m 105 |\u001b[39m         \u001b[90m// Không chờ response: browser phải chặn submit nên request count là oracle.\u001b[39m\n \u001b[90m 106 |\u001b[39m         expect(loginRequests)\u001b[33m.\u001b[39mtoBe(expected\u001b[33m.\u001b[39mloginRequestCount)\u001b[33m;\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:103:47\u001b[22m"
+                    },
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts",
+                        "column": 31,
+                        "line": 106
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\n \u001b[90m 104 |\u001b[39m         \u001b[36mawait\u001b[39m login\u001b[33m.\u001b[39mlogin(data\u001b[33m.\u001b[39memail\u001b[33m,\u001b[39m data\u001b[33m.\u001b[39mpassword)\u001b[33m;\u001b[39m\n \u001b[90m 105 |\u001b[39m         \u001b[90m// Không chờ response: browser phải chặn submit nên request count là oracle.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 106 |\u001b[39m         expect(loginRequests)\u001b[33m.\u001b[39mtoBe(expected\u001b[33m.\u001b[39mloginRequestCount)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 107 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/\\/login/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 108 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 109 |\u001b[39m       }\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:106:31\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:31:34.126Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:31:34.167Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A07--bcd0e-t-bị-chặn-không-gửi-request-chromium/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A07--bcd0e-t-bị-chặn-không-gửi-request-chromium/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A07--bcd0e-t-bị-chặn-không-gửi-request-chromium/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts",
+                    "column": 47,
+                    "line": 103
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-fe6fe0247f704cf3e38a",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A08 Email rỗng bị chặn",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:31:45.668Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 688,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:31:45.625Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:31:45.668Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-67c233afbf4c390a5f22",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A09 Password rỗng bị chặn",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:31:46.435Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 542,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:31:46.429Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:31:46.435Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-614b5220e5505acec3d2",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A10 Email không tồn tại trả lỗi chung",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:31:46.984Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 442,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:31:46.980Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:31:46.984Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-3dcb7f961d04cb876511",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A11 Sai mật khẩu và email không tồn tại cùng thông báo",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:31:47.431Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 493,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:31:47.429Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:31:47.431Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-7b37e5de770b93542708",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A12 Password không hiển thị plaintext",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:31:47.927Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 10321,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form input').nth(1)\nExpected: \u001b[32m\"password\"\u001b[39m\nReceived: \u001b[31m\"text\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveAttribute\" locator('form input').nth(1) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('form input').nth(1)\u001b[22m\n\u001b[2m    24 × locator resolved to <input value=\"\" required=\"\" type=\"text\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"text\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form input').nth(1)\nExpected: \u001b[32m\"password\"\u001b[39m\nReceived: \u001b[31m\"text\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveAttribute\" locator('form input').nth(1) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('form input').nth(1)\u001b[22m\n\u001b[2m    24 × locator resolved to <input value=\"\" required=\"\" type=\"text\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"text\"\u001b[22m\n\n    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:166:50",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts",
+                      "column": 50,
+                      "line": 166
+                    },
+                    "snippet": " \u001b[90m 164 |\u001b[39m\n \u001b[90m 165 |\u001b[39m       \u001b[36mcase\u001b[39m \u001b[32m'A12'\u001b[39m\u001b[33m:\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 166 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(login\u001b[33m.\u001b[39mpasswordInput())\u001b[33m.\u001b[39mtoHaveAttribute(\n \u001b[90m     |\u001b[39m                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 167 |\u001b[39m           \u001b[32m'type'\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 168 |\u001b[39m           \u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mfieldType)\u001b[33m,\u001b[39m\n \u001b[90m 169 |\u001b[39m         )\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts",
+                        "column": 50,
+                        "line": 166
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form input').nth(1)\nExpected: \u001b[32m\"password\"\u001b[39m\nReceived: \u001b[31m\"text\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveAttribute\" locator('form input').nth(1) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('form input').nth(1)\u001b[22m\n\u001b[2m    24 × locator resolved to <input value=\"\" required=\"\" type=\"text\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"text\"\u001b[22m\n\n\n \u001b[90m 164 |\u001b[39m\n \u001b[90m 165 |\u001b[39m       \u001b[36mcase\u001b[39m \u001b[32m'A12'\u001b[39m\u001b[33m:\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 166 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(login\u001b[33m.\u001b[39mpasswordInput())\u001b[33m.\u001b[39mtoHaveAttribute(\n \u001b[90m     |\u001b[39m                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 167 |\u001b[39m           \u001b[32m'type'\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 168 |\u001b[39m           \u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mfieldType)\u001b[33m,\u001b[39m\n \u001b[90m 169 |\u001b[39m         )\u001b[33m;\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:166:50\u001b[22m"
+                    },
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts",
+                        "column": 33,
+                        "line": 180
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\n \u001b[90m 178 |\u001b[39m           data\u001b[33m.\u001b[39mpassword\u001b[33m,\u001b[39m\n \u001b[90m 179 |\u001b[39m         )\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 180 |\u001b[39m         expect(plaintextInputs)\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 181 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(data\u001b[33m.\u001b[39mpassword))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 182 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 183 |\u001b[39m       }\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:180:33\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:31:47.926Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:31:47.927Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A12-Password-không-hiển-thị-plaintext-chromium/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A12-Password-không-hiển-thị-plaintext-chromium/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A12-Password-không-hiển-thị-plaintext-chromium/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts",
+                    "column": 50,
+                    "line": 166
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-948bf130c5e73d863120",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A13 Đăng nhập đúng reset bộ đếm",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:31:59.231Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 10914,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/$/\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:5173/login\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    24 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://127.0.0.1:5173/login\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/$/\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:5173/login\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    24 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://127.0.0.1:5173/login\"\u001b[22m\n\n    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:196:32",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts",
+                      "column": 32,
+                      "line": 196
+                    },
+                    "snippet": " \u001b[90m 194 |\u001b[39m           \u001b[36mawait\u001b[39m response\u001b[33m;\u001b[39m\n \u001b[90m 195 |\u001b[39m           \u001b[36mif\u001b[39m (step \u001b[33m===\u001b[39m \u001b[32m'correct'\u001b[39m) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 196 |\u001b[39m             \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/\\/$/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 197 |\u001b[39m             \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'header'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\n \u001b[90m 198 |\u001b[39m               \u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mvisibleText)\u001b[33m,\u001b[39m\n \u001b[90m 199 |\u001b[39m             )\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts",
+                        "column": 32,
+                        "line": 196
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/$/\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:5173/login\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    24 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://127.0.0.1:5173/login\"\u001b[22m\n\n\n \u001b[90m 194 |\u001b[39m           \u001b[36mawait\u001b[39m response\u001b[33m;\u001b[39m\n \u001b[90m 195 |\u001b[39m           \u001b[36mif\u001b[39m (step \u001b[33m===\u001b[39m \u001b[32m'correct'\u001b[39m) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 196 |\u001b[39m             \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/\\/$/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 197 |\u001b[39m             \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'header'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\n \u001b[90m 198 |\u001b[39m               \u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mvisibleText)\u001b[33m,\u001b[39m\n \u001b[90m 199 |\u001b[39m             )\u001b[33m;\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:196:32\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:31:59.191Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:31:59.231Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A13-Đăng-nhập-đúng-reset-bộ-đếm-chromium/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A13-Đăng-nhập-đúng-reset-bộ-đếm-chromium/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A13-Đăng-nhập-đúng-reset-bộ-đếm-chromium/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts",
+                    "column": 32,
+                    "line": 196
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-53ab2e160bd38e3d8c37",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A14 Token được lưu và gửi trong header Authorization",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:32:11.280Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 700,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:32:11.239Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:32:11.280Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-c7ab697a729fd66d5c35",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-13T19:30:34.482Z",
+    "duration": 97620.24900000001,
+    "expected": 9,
+    "skipped": 0,
+    "unexpected": 5,
+    "flaky": 0
+  }
+}

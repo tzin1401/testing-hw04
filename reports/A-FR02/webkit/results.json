@@ -1,0 +1,1106 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/home/zinn/zinn/testing/hw04/node_modules/.bin/playwright",
+      "test",
+      "tests/23120190_A-FR02-login.spec.ts",
+      "--project=webkit",
+      "--reporter=html,json"
+    ],
+    "configFile": "/home/zinn/zinn/testing/hw04/playwright.config.ts",
+    "rootDir": "/home/zinn/zinn/testing/hw04/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "Run by": "23120190",
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/zinn/zinn/testing/hw04/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120190",
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/zinn/zinn/testing/hw04/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/home/zinn/zinn/testing/hw04/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120190",
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "/home/zinn/zinn/testing/hw04/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/home/zinn/zinn/testing/hw04/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120190",
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "/home/zinn/zinn/testing/hw04/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/zinn/zinn/testing/hw04/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120190",
+          "actualWorkers": 1
+        },
+        "name": "webkit",
+        "testDir": "/home/zinn/zinn/testing/hw04/tests",
+        "snapshotDir": "/home/zinn/zinn/testing/hw04/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:5173",
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "video": "off",
+          "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 2,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "webkit",
+          "screen": {
+            "width": 1792,
+            "height": 1120
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "webkit"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "23120190_A-FR02-login.spec.ts",
+      "file": "23120190_A-FR02-login.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "A01 Đăng nhập đúng trả token và chuyển trang chủ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:34:12.521Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1537,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:34:12.479Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:34:12.521Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-f5bbb878e6355278a641",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A02 Sai mật khẩu 1 lần chưa khóa",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:34:14.153Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1588,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:34:14.145Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:34:14.153Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-3e0a9fa4bdf865bbd6f6",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A03 Sai mật khẩu 2 lần vẫn chưa khóa",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:34:15.746Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 11302,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/$/\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:5173/login\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    24 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://127.0.0.1:5173/login\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/$/\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:5173/login\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    24 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://127.0.0.1:5173/login\"\u001b[22m\n\n    at LoginPage.expectLoggedIn (/home/zinn/zinn/testing/hw04/pages/LoginPage.ts:46:29)\n    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:57:21",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/pages/LoginPage.ts",
+                      "column": 29,
+                      "line": 46
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39m../pages/LoginPage.ts:46\n\n \u001b[90m 44 |\u001b[39m\n \u001b[90m 45 |\u001b[39m   \u001b[36masync\u001b[39m expectLoggedIn(greeting\u001b[33m:\u001b[39m string)\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 46 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/\\/$/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 47 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(\u001b[32m'header'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(greeting)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m   }\n \u001b[90m 49 |\u001b[39m }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/pages/LoginPage.ts",
+                        "column": 29,
+                        "line": 46
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/$/\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:5173/login\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    24 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://127.0.0.1:5173/login\"\u001b[22m\n\n\n\u001b[90m   at \u001b[39m../pages/LoginPage.ts:46\n\n \u001b[90m 44 |\u001b[39m\n \u001b[90m 45 |\u001b[39m   \u001b[36masync\u001b[39m expectLoggedIn(greeting\u001b[33m:\u001b[39m string)\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 46 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/\\/$/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 47 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(\u001b[32m'header'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(greeting)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m   }\n \u001b[90m 49 |\u001b[39m }\n\u001b[2m    at LoginPage.expectLoggedIn (/home/zinn/zinn/testing/hw04/pages/LoginPage.ts:46:29)\u001b[22m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:57:21\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:34:15.743Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:34:15.746Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A03-Sai-mật-khẩu-2-lần-vẫn-chưa-khóa-webkit/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A03-Sai-mật-khẩu-2-lần-vẫn-chưa-khóa-webkit/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A03-Sai-mật-khẩu-2-lần-vẫn-chưa-khóa-webkit/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/pages/LoginPage.ts",
+                    "column": 29,
+                    "line": 46
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-321eb3d1d0a3e403f743",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A04 Sai lần thứ 3 khóa tài khoản",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:34:27.921Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1383,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:34:27.890Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:34:27.921Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-bf0395002a3418b5bfb9",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A05 Đúng mật khẩu trong lúc khóa bị từ chối",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:34:29.377Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1504,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:34:29.375Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:34:29.377Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-302973530457646529b6",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A06 Hết 30 giây đăng nhập lại thành công",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:34:30.886Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 44566,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/$/\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:5173/login\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    24 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://127.0.0.1:5173/login\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/$/\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:5173/login\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    24 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://127.0.0.1:5173/login\"\u001b[22m\n\n    at LoginPage.expectLoggedIn (/home/zinn/zinn/testing/hw04/pages/LoginPage.ts:46:29)\n    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:98:21",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/pages/LoginPage.ts",
+                      "column": 29,
+                      "line": 46
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39m../pages/LoginPage.ts:46\n\n \u001b[90m 44 |\u001b[39m\n \u001b[90m 45 |\u001b[39m   \u001b[36masync\u001b[39m expectLoggedIn(greeting\u001b[33m:\u001b[39m string)\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 46 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/\\/$/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 47 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(\u001b[32m'header'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(greeting)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m   }\n \u001b[90m 49 |\u001b[39m }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/pages/LoginPage.ts",
+                        "column": 29,
+                        "line": 46
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/$/\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:5173/login\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    24 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://127.0.0.1:5173/login\"\u001b[22m\n\n\n\u001b[90m   at \u001b[39m../pages/LoginPage.ts:46\n\n \u001b[90m 44 |\u001b[39m\n \u001b[90m 45 |\u001b[39m   \u001b[36masync\u001b[39m expectLoggedIn(greeting\u001b[33m:\u001b[39m string)\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 46 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/\\/$/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 47 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(\u001b[32m'header'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(greeting)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m   }\n \u001b[90m 49 |\u001b[39m }\n\u001b[2m    at LoginPage.expectLoggedIn (/home/zinn/zinn/testing/hw04/pages/LoginPage.ts:46:29)\u001b[22m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:98:21\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:34:30.884Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:34:30.886Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A06--410f1-ây-đăng-nhập-lại-thành-công-webkit/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A06--410f1-ây-đăng-nhập-lại-thành-công-webkit/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A06--410f1-ây-đăng-nhập-lại-thành-công-webkit/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/pages/LoginPage.ts",
+                    "column": 29,
+                    "line": 46
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-ca354de971f41c288399",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A07 Email sai format bị chặn, không gửi request",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:35:16.549Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 11048,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form input').first()\nExpected: \u001b[32m\"email\"\u001b[39m\nReceived: \u001b[31m\"text\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveAttribute\" locator('form input').first() with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('form input').first()\u001b[22m\n\u001b[2m    24 × locator resolved to <input value=\"\" required=\"\" type=\"text\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"text\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form input').first()\nExpected: \u001b[32m\"email\"\u001b[39m\nReceived: \u001b[31m\"text\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveAttribute\" locator('form input').first() with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('form input').first()\u001b[22m\n\u001b[2m    24 × locator resolved to <input value=\"\" required=\"\" type=\"text\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"text\"\u001b[22m\n\n    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:103:47",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts",
+                      "column": 47,
+                      "line": 103
+                    },
+                    "snippet": " \u001b[90m 101 |\u001b[39m\n \u001b[90m 102 |\u001b[39m       \u001b[36mcase\u001b[39m \u001b[32m'A07'\u001b[39m\u001b[33m:\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 103 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(login\u001b[33m.\u001b[39memailInput())\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'type'\u001b[39m\u001b[33m,\u001b[39m \u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mfieldType))\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 104 |\u001b[39m         \u001b[36mawait\u001b[39m login\u001b[33m.\u001b[39mlogin(data\u001b[33m.\u001b[39memail\u001b[33m,\u001b[39m data\u001b[33m.\u001b[39mpassword)\u001b[33m;\u001b[39m\n \u001b[90m 105 |\u001b[39m         \u001b[90m// Không chờ response: browser phải chặn submit nên request count là oracle.\u001b[39m\n \u001b[90m 106 |\u001b[39m         expect(loginRequests)\u001b[33m.\u001b[39mtoBe(expected\u001b[33m.\u001b[39mloginRequestCount)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts",
+                        "column": 47,
+                        "line": 103
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form input').first()\nExpected: \u001b[32m\"email\"\u001b[39m\nReceived: \u001b[31m\"text\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveAttribute\" locator('form input').first() with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('form input').first()\u001b[22m\n\u001b[2m    24 × locator resolved to <input value=\"\" required=\"\" type=\"text\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"text\"\u001b[22m\n\n\n \u001b[90m 101 |\u001b[39m\n \u001b[90m 102 |\u001b[39m       \u001b[36mcase\u001b[39m \u001b[32m'A07'\u001b[39m\u001b[33m:\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 103 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(login\u001b[33m.\u001b[39memailInput())\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'type'\u001b[39m\u001b[33m,\u001b[39m \u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mfieldType))\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 104 |\u001b[39m         \u001b[36mawait\u001b[39m login\u001b[33m.\u001b[39mlogin(data\u001b[33m.\u001b[39memail\u001b[33m,\u001b[39m data\u001b[33m.\u001b[39mpassword)\u001b[33m;\u001b[39m\n \u001b[90m 105 |\u001b[39m         \u001b[90m// Không chờ response: browser phải chặn submit nên request count là oracle.\u001b[39m\n \u001b[90m 106 |\u001b[39m         expect(loginRequests)\u001b[33m.\u001b[39mtoBe(expected\u001b[33m.\u001b[39mloginRequestCount)\u001b[33m;\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:103:47\u001b[22m"
+                    },
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts",
+                        "column": 31,
+                        "line": 106
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\n \u001b[90m 104 |\u001b[39m         \u001b[36mawait\u001b[39m login\u001b[33m.\u001b[39mlogin(data\u001b[33m.\u001b[39memail\u001b[33m,\u001b[39m data\u001b[33m.\u001b[39mpassword)\u001b[33m;\u001b[39m\n \u001b[90m 105 |\u001b[39m         \u001b[90m// Không chờ response: browser phải chặn submit nên request count là oracle.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 106 |\u001b[39m         expect(loginRequests)\u001b[33m.\u001b[39mtoBe(expected\u001b[33m.\u001b[39mloginRequestCount)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 107 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/\\/login/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 108 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 109 |\u001b[39m       }\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:106:31\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:35:16.508Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:35:16.549Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A07--bcd0e-t-bị-chặn-không-gửi-request-webkit/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A07--bcd0e-t-bị-chặn-không-gửi-request-webkit/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A07--bcd0e-t-bị-chặn-không-gửi-request-webkit/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts",
+                    "column": 47,
+                    "line": 103
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-c6f4da167ca0c8d18bc5",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A08 Email rỗng bị chặn",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:35:28.503Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1280,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:35:28.460Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:35:28.503Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-8551ca3e339fdea57ced",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A09 Password rỗng bị chặn",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:35:29.895Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1092,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:35:29.892Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:35:29.895Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-78e88c81017129a72143",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A10 Email không tồn tại trả lỗi chung",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:35:30.990Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 841,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:35:30.989Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:35:30.990Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-b25ff4bbb5c7b9449d63",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A11 Sai mật khẩu và email không tồn tại cùng thông báo",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:35:31.835Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1011,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:35:31.834Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:35:31.835Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-fcefc66880c3294977ce",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A12 Password không hiển thị plaintext",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:35:32.852Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 10918,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form input').nth(1)\nExpected: \u001b[32m\"password\"\u001b[39m\nReceived: \u001b[31m\"text\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveAttribute\" locator('form input').nth(1) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('form input').nth(1)\u001b[22m\n\u001b[2m    24 × locator resolved to <input value=\"\" required=\"\" type=\"text\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"text\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form input').nth(1)\nExpected: \u001b[32m\"password\"\u001b[39m\nReceived: \u001b[31m\"text\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveAttribute\" locator('form input').nth(1) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('form input').nth(1)\u001b[22m\n\u001b[2m    24 × locator resolved to <input value=\"\" required=\"\" type=\"text\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"text\"\u001b[22m\n\n    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:166:50",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts",
+                      "column": 50,
+                      "line": 166
+                    },
+                    "snippet": " \u001b[90m 164 |\u001b[39m\n \u001b[90m 165 |\u001b[39m       \u001b[36mcase\u001b[39m \u001b[32m'A12'\u001b[39m\u001b[33m:\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 166 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(login\u001b[33m.\u001b[39mpasswordInput())\u001b[33m.\u001b[39mtoHaveAttribute(\n \u001b[90m     |\u001b[39m                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 167 |\u001b[39m           \u001b[32m'type'\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 168 |\u001b[39m           \u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mfieldType)\u001b[33m,\u001b[39m\n \u001b[90m 169 |\u001b[39m         )\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts",
+                        "column": 50,
+                        "line": 166
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form input').nth(1)\nExpected: \u001b[32m\"password\"\u001b[39m\nReceived: \u001b[31m\"text\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveAttribute\" locator('form input').nth(1) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('form input').nth(1)\u001b[22m\n\u001b[2m    24 × locator resolved to <input value=\"\" required=\"\" type=\"text\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"text\"\u001b[22m\n\n\n \u001b[90m 164 |\u001b[39m\n \u001b[90m 165 |\u001b[39m       \u001b[36mcase\u001b[39m \u001b[32m'A12'\u001b[39m\u001b[33m:\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 166 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(login\u001b[33m.\u001b[39mpasswordInput())\u001b[33m.\u001b[39mtoHaveAttribute(\n \u001b[90m     |\u001b[39m                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 167 |\u001b[39m           \u001b[32m'type'\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 168 |\u001b[39m           \u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mfieldType)\u001b[33m,\u001b[39m\n \u001b[90m 169 |\u001b[39m         )\u001b[33m;\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:166:50\u001b[22m"
+                    },
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts",
+                        "column": 33,
+                        "line": 180
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\n \u001b[90m 178 |\u001b[39m           data\u001b[33m.\u001b[39mpassword\u001b[33m,\u001b[39m\n \u001b[90m 179 |\u001b[39m         )\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 180 |\u001b[39m         expect(plaintextInputs)\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 181 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(data\u001b[33m.\u001b[39mpassword))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 182 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 183 |\u001b[39m       }\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:180:33\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:35:32.849Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:35:32.852Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A12-Password-không-hiển-thị-plaintext-webkit/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A12-Password-không-hiển-thị-plaintext-webkit/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A12-Password-không-hiển-thị-plaintext-webkit/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts",
+                    "column": 50,
+                    "line": 166
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-042991c5c5962a85c6a4",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A13 Đăng nhập đúng reset bộ đếm",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:35:44.521Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 11508,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/$/\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:5173/login\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    24 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://127.0.0.1:5173/login\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/$/\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:5173/login\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    24 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://127.0.0.1:5173/login\"\u001b[22m\n\n    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:196:32",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts",
+                      "column": 32,
+                      "line": 196
+                    },
+                    "snippet": " \u001b[90m 194 |\u001b[39m           \u001b[36mawait\u001b[39m response\u001b[33m;\u001b[39m\n \u001b[90m 195 |\u001b[39m           \u001b[36mif\u001b[39m (step \u001b[33m===\u001b[39m \u001b[32m'correct'\u001b[39m) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 196 |\u001b[39m             \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/\\/$/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 197 |\u001b[39m             \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'header'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\n \u001b[90m 198 |\u001b[39m               \u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mvisibleText)\u001b[33m,\u001b[39m\n \u001b[90m 199 |\u001b[39m             )\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts",
+                        "column": 32,
+                        "line": 196
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/$/\u001b[39m\nReceived string:  \u001b[31m\"http://127.0.0.1:5173/login\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    24 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"http://127.0.0.1:5173/login\"\u001b[22m\n\n\n \u001b[90m 194 |\u001b[39m           \u001b[36mawait\u001b[39m response\u001b[33m;\u001b[39m\n \u001b[90m 195 |\u001b[39m           \u001b[36mif\u001b[39m (step \u001b[33m===\u001b[39m \u001b[32m'correct'\u001b[39m) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 196 |\u001b[39m             \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/\\/$/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 197 |\u001b[39m             \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'header'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\n \u001b[90m 198 |\u001b[39m               \u001b[33mString\u001b[39m(expected\u001b[33m.\u001b[39mvisibleText)\u001b[33m,\u001b[39m\n \u001b[90m 199 |\u001b[39m             )\u001b[33m;\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts:196:32\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:35:44.488Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:35:44.521Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A13-Đăng-nhập-đúng-reset-bộ-đếm-webkit/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A13-Đăng-nhập-đúng-reset-bộ-đếm-webkit/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_A-FR02-login-A13-Đăng-nhập-đúng-reset-bộ-đếm-webkit/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/tests/23120190_A-FR02-login.spec.ts",
+                    "column": 32,
+                    "line": 196
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-24423f7c8265a92cebbd",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "A14 Token được lưu và gửi trong header Authorization",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:35:56.952Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1225,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:35:56.916Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:35:56.952Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ad1b30d8c113b8234ff8-56c1634e6e02643ad39d",
+          "file": "23120190_A-FR02-login.spec.ts",
+          "line": 17,
+          "column": 3
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-13T19:34:11.641Z",
+    "duration": 106799.24500000001,
+    "expected": 9,
+    "skipped": 0,
+    "unexpected": 5,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,1082 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/home/zinn/zinn/testing/hw04/node_modules/.bin/playwright",
+      "test",
+      "tests/23120190_C-FR14-category.spec.ts",
+      "--project=chromium",
+      "--reporter=html,json"
+    ],
+    "configFile": "/home/zinn/zinn/testing/hw04/playwright.config.ts",
+    "rootDir": "/home/zinn/zinn/testing/hw04/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "Run by": "23120190",
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/zinn/zinn/testing/hw04/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120190",
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/zinn/zinn/testing/hw04/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/home/zinn/zinn/testing/hw04/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120190",
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "/home/zinn/zinn/testing/hw04/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/home/zinn/zinn/testing/hw04/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120190",
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "/home/zinn/zinn/testing/hw04/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/zinn/zinn/testing/hw04/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "Run by": "23120190",
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "/home/zinn/zinn/testing/hw04/tests",
+        "snapshotDir": "/home/zinn/zinn/testing/hw04/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:5173",
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "video": "off",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "23120190_C-FR14-category.spec.ts",
+      "file": "23120190_C-FR14-category.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "C01 Admin login và mở tab Danh mục",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:43:55.736Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 559,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:43:55.707Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:43:55.736Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "efb5b644c575ed222aa6-3e14e66af46e0bf7d502",
+          "file": "23120190_C-FR14-category.spec.ts",
+          "line": 67,
+          "column": 3
+        },
+        {
+          "title": "C02 Danh sách seed hiển thị ID và tên",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:43:56.343Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 452,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:43:56.341Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:43:56.343Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "efb5b644c575ed222aa6-2562930d4d40a4c58f49",
+          "file": "23120190_C-FR14-category.spec.ts",
+          "line": 67,
+          "column": 3
+        },
+        {
+          "title": "C03 Thêm danh mục hợp lệ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:43:56.799Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 731,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:43:56.798Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:43:56.799Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "efb5b644c575ed222aa6-6d0ae7a3c7a63ed023b2",
+          "file": "23120190_C-FR14-category.spec.ts",
+          "line": 67,
+          "column": 3
+        },
+        {
+          "title": "C04 Danh mục mới còn sau reload",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:43:57.544Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 952,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:43:57.536Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:43:57.544Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "efb5b644c575ed222aa6-818fab6fa85b88bfc113",
+          "file": "23120190_C-FR14-category.spec.ts",
+          "line": 67,
+          "column": 3
+        },
+        {
+          "title": "C05 Tên rỗng không tạo danh mục",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:43:58.507Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 3625,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText(/không được để trống|bắt buộc|vui lòng nhập/i)\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText(/không được để trống|bắt buộc|vui lòng nhập/i) with timeout 3000ms\u001b[22m\n\u001b[2m  - waiting for getByText(/không được để trống|bắt buộc|vui lòng nhập/i)\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText(/không được để trống|bắt buộc|vui lòng nhập/i)\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText(/không được để trống|bắt buộc|vui lòng nhập/i) with timeout 3000ms\u001b[22m\n\u001b[2m  - waiting for getByText(/không được để trống|bắt buộc|vui lòng nhập/i)\u001b[22m\n\n    at /home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts:139:12",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts",
+                      "column": 12,
+                      "line": 139
+                    },
+                    "snippet": " \u001b[90m 137 |\u001b[39m         \u001b[36mawait\u001b[39m expect\n \u001b[90m 138 |\u001b[39m           \u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[35m/không được để trống|bắt buộc|vui lòng nhập/i\u001b[39m))\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 139 |\u001b[39m           \u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m3000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 140 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 141 |\u001b[39m       }\n \u001b[90m 142 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts",
+                        "column": 12,
+                        "line": 139
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText(/không được để trống|bắt buộc|vui lòng nhập/i)\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText(/không được để trống|bắt buộc|vui lòng nhập/i) with timeout 3000ms\u001b[22m\n\u001b[2m  - waiting for getByText(/không được để trống|bắt buộc|vui lòng nhập/i)\u001b[22m\n\n\n \u001b[90m 137 |\u001b[39m         \u001b[36mawait\u001b[39m expect\n \u001b[90m 138 |\u001b[39m           \u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[35m/không được để trống|bắt buộc|vui lòng nhập/i\u001b[39m))\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 139 |\u001b[39m           \u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m3000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 140 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 141 |\u001b[39m       }\n \u001b[90m 142 |\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts:139:12\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:43:58.505Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:43:58.507Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_C-FR14-category-C05-Tên-rỗng-không-tạo-danh-mục-chromium/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_C-FR14-category-C05-Tên-rỗng-không-tạo-danh-mục-chromium/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_C-FR14-category-C05-Tên-rỗng-không-tạo-danh-mục-chromium/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts",
+                    "column": 12,
+                    "line": 139
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "efb5b644c575ed222aa6-37ce292beee7300b8703",
+          "file": "23120190_C-FR14-category.spec.ts",
+          "line": 67,
+          "column": 3
+        },
+        {
+          "title": "C06 Tên toàn khoảng trắng không tạo",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:44:03.052Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 3745,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText(/không được để trống|bắt buộc|vui lòng nhập/i)\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText(/không được để trống|bắt buộc|vui lòng nhập/i) with timeout 3000ms\u001b[22m\n\u001b[2m  - waiting for getByText(/không được để trống|bắt buộc|vui lòng nhập/i)\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText(/không được để trống|bắt buộc|vui lòng nhập/i)\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText(/không được để trống|bắt buộc|vui lòng nhập/i) with timeout 3000ms\u001b[22m\n\u001b[2m  - waiting for getByText(/không được để trống|bắt buộc|vui lòng nhập/i)\u001b[22m\n\n    at /home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts:139:12",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts",
+                      "column": 12,
+                      "line": 139
+                    },
+                    "snippet": " \u001b[90m 137 |\u001b[39m         \u001b[36mawait\u001b[39m expect\n \u001b[90m 138 |\u001b[39m           \u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[35m/không được để trống|bắt buộc|vui lòng nhập/i\u001b[39m))\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 139 |\u001b[39m           \u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m3000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 140 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 141 |\u001b[39m       }\n \u001b[90m 142 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts",
+                        "column": 12,
+                        "line": 139
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText(/không được để trống|bắt buộc|vui lòng nhập/i)\nExpected: visible\nTimeout: 3000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByText(/không được để trống|bắt buộc|vui lòng nhập/i) with timeout 3000ms\u001b[22m\n\u001b[2m  - waiting for getByText(/không được để trống|bắt buộc|vui lòng nhập/i)\u001b[22m\n\n\n \u001b[90m 137 |\u001b[39m         \u001b[36mawait\u001b[39m expect\n \u001b[90m 138 |\u001b[39m           \u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[35m/không được để trống|bắt buộc|vui lòng nhập/i\u001b[39m))\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 139 |\u001b[39m           \u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m3000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 140 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 141 |\u001b[39m       }\n \u001b[90m 142 |\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts:139:12\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:44:03.015Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:44:03.052Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_C-FR14-category-C06-Tên-toàn-khoảng-trắng-không-tạo-chromium/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_C-FR14-category-C06-Tên-toàn-khoảng-trắng-không-tạo-chromium/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_C-FR14-category-C06-Tên-toàn-khoảng-trắng-không-tạo-chromium/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts",
+                    "column": 12,
+                    "line": 139
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "efb5b644c575ed222aa6-a4ddf85f57b9ea790bba",
+          "file": "23120190_C-FR14-category.spec.ts",
+          "line": 67,
+          "column": 3
+        },
+        {
+          "title": "C07 Tên trùng ghi observation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:44:07.868Z"
+                },
+                {
+                  "type": "observation",
+                  "description": "C07 duplicate name rows = 1"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 853,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:44:07.825Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:44:07.868Z"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "C07 duplicate name rows = 1"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "efb5b644c575ed222aa6-d8128dd1e877ece11aac",
+          "file": "23120190_C-FR14-category.spec.ts",
+          "line": 67,
+          "column": 3
+        },
+        {
+          "title": "C08 Xóa danh mục được chọn",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:44:08.801Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 775,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:44:08.799Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:44:08.801Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "efb5b644c575ed222aa6-800388e1467095365068",
+          "file": "23120190_C-FR14-category.spec.ts",
+          "line": 67,
+          "column": 3
+        },
+        {
+          "title": "C09 Xóa chỉ ảnh hưởng danh mục được chọn",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:44:09.581Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1131,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:44:09.578Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:44:09.581Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "efb5b644c575ed222aa6-1c460c1faaaa5e67c0ce",
+          "file": "23120190_C-FR14-category.spec.ts",
+          "line": 67,
+          "column": 3
+        },
+        {
+          "title": "C10 User thường không vào được Admin UI",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:44:10.719Z"
+                },
+                {
+                  "type": "observation",
+                  "description": "C10 dialog: Bạn không phải là admin!"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 455,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:44:10.716Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:44:10.719Z"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "C10 dialog: Bạn không phải là admin!"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "efb5b644c575ed222aa6-aa5d8755372550a6c39a",
+          "file": "23120190_C-FR14-category.spec.ts",
+          "line": 67,
+          "column": 3
+        },
+        {
+          "title": "C11 User token không đọc được dữ liệu admin",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:44:11.180Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 50519,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n    at /home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts:242:44",
+                    "location": {
+                      "file": "/home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts",
+                      "column": 44,
+                      "line": 242
+                    },
+                    "snippet": " \u001b[90m 240 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m response \u001b[36mof\u001b[39m [usersResponse\u001b[33m,\u001b[39m ordersResponse]) {\n \u001b[90m 241 |\u001b[39m           \u001b[36mif\u001b[39m (response) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 242 |\u001b[39m             expect\u001b[33m.\u001b[39msoft(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(\u001b[35m400\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 243 |\u001b[39m           }\n \u001b[90m 244 |\u001b[39m         }\n \u001b[90m 245 |\u001b[39m         \u001b[90m// SRS/FR-12: token user không được mở Admin UI.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts",
+                        "column": 44,
+                        "line": 242
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n\n \u001b[90m 240 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m response \u001b[36mof\u001b[39m [usersResponse\u001b[33m,\u001b[39m ordersResponse]) {\n \u001b[90m 241 |\u001b[39m           \u001b[36mif\u001b[39m (response) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 242 |\u001b[39m             expect\u001b[33m.\u001b[39msoft(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(\u001b[35m400\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 243 |\u001b[39m           }\n \u001b[90m 244 |\u001b[39m         }\n \u001b[90m 245 |\u001b[39m         \u001b[90m// SRS/FR-12: token user không được mở Admin UI.\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts:242:44\u001b[22m"
+                    },
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts",
+                        "column": 44,
+                        "line": 242
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m400\u001b[39m\nReceived:    \u001b[31m200\u001b[39m\n\n \u001b[90m 240 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m response \u001b[36mof\u001b[39m [usersResponse\u001b[33m,\u001b[39m ordersResponse]) {\n \u001b[90m 241 |\u001b[39m           \u001b[36mif\u001b[39m (response) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 242 |\u001b[39m             expect\u001b[33m.\u001b[39msoft(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(\u001b[35m400\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 243 |\u001b[39m           }\n \u001b[90m 244 |\u001b[39m         }\n \u001b[90m 245 |\u001b[39m         \u001b[90m// SRS/FR-12: token user không được mở Admin UI.\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts:242:44\u001b[22m"
+                    },
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts",
+                        "column": 48,
+                        "line": 246
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('button', { name: 'Login' })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"soft toBeVisible\" getByRole('button', { name: 'Login' }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Login' })\u001b[22m\n\n\n \u001b[90m 244 |\u001b[39m         }\n \u001b[90m 245 |\u001b[39m         \u001b[90m// SRS/FR-12: token user không được mở Admin UI.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 246 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(admin\u001b[33m.\u001b[39mloginButton())\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 247 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(admin\u001b[33m.\u001b[39msidebarItem(\u001b[32m'Danh mục'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 248 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(admin\u001b[33m.\u001b[39mheading())\u001b[33m.\u001b[39mtoHaveCount(\u001b[33mNumber\u001b[39m(expected\u001b[33m.\u001b[39mheadingCount))\u001b[33m;\u001b[39m\n \u001b[90m 249 |\u001b[39m         \u001b[90m// Nếu SUT vẫn render admin, thu thập thêm bằng chứng dữ liệu bị lộ.\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts:246:48\u001b[22m"
+                    },
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts",
+                        "column": 58,
+                        "line": 247
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('li').filter({ hasText: 'Danh mục' }).first()\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveCount\" locator('li').filter({ hasText: 'Danh mục' }).first() with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('li').filter({ hasText: 'Danh mục' }).first()\u001b[22m\n\u001b[2m    24 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n\n \u001b[90m 245 |\u001b[39m         \u001b[90m// SRS/FR-12: token user không được mở Admin UI.\u001b[39m\n \u001b[90m 246 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(admin\u001b[33m.\u001b[39mloginButton())\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 247 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(admin\u001b[33m.\u001b[39msidebarItem(\u001b[32m'Danh mục'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 248 |\u001b[39m         \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(admin\u001b[33m.\u001b[39mheading())\u001b[33m.\u001b[39mtoHaveCount(\u001b[33mNumber\u001b[39m(expected\u001b[33m.\u001b[39mheadingCount))\u001b[33m;\u001b[39m\n \u001b[90m 249 |\u001b[39m         \u001b[90m// Nếu SUT vẫn render admin, thu thập thêm bằng chứng dữ liệu bị lộ.\u001b[39m\n \u001b[90m 250 |\u001b[39m         \u001b[36mif\u001b[39m (\u001b[36mawait\u001b[39m admin\u001b[33m.\u001b[39msidebarItem(\u001b[32m'Người dùng'\u001b[39m)\u001b[33m.\u001b[39misVisible()\u001b[33m.\u001b[39mcatch(() \u001b[33m=>\u001b[39m \u001b[36mfalse\u001b[39m)) {\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts:247:58\u001b[22m"
+                    },
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts",
+                        "column": 35,
+                        "line": 252
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('tbody tr')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m29\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveCount\" locator('tbody tr') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('tbody tr')\u001b[22m\n\u001b[2m    24 × locator resolved to 29 elements\u001b[22m\n\u001b[2m       - unexpected value \"29\"\u001b[22m\n\n\n \u001b[90m 250 |\u001b[39m         \u001b[36mif\u001b[39m (\u001b[36mawait\u001b[39m admin\u001b[33m.\u001b[39msidebarItem(\u001b[32m'Người dùng'\u001b[39m)\u001b[33m.\u001b[39misVisible()\u001b[33m.\u001b[39mcatch(() \u001b[33m=>\u001b[39m \u001b[36mfalse\u001b[39m)) {\n \u001b[90m 251 |\u001b[39m           \u001b[36mawait\u001b[39m admin\u001b[33m.\u001b[39msidebarItem(\u001b[32m'Người dùng'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 252 |\u001b[39m           \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(rows)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 253 |\u001b[39m           \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[33mADMIN_EMAIL\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 254 |\u001b[39m         }\n \u001b[90m 255 |\u001b[39m         \u001b[36mif\u001b[39m (\u001b[36mawait\u001b[39m admin\u001b[33m.\u001b[39msidebarItem(\u001b[32m'Danh mục'\u001b[39m)\u001b[33m.\u001b[39misVisible()\u001b[33m.\u001b[39mcatch(() \u001b[33m=>\u001b[39m \u001b[36mfalse\u001b[39m)) {\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts:252:35\u001b[22m"
+                    },
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts",
+                        "column": 58,
+                        "line": 253
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByText('admin@eshop.com')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveCount\" getByText('admin@eshop.com') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByText('admin@eshop.com')\u001b[22m\n\u001b[2m    24 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n\n \u001b[90m 251 |\u001b[39m           \u001b[36mawait\u001b[39m admin\u001b[33m.\u001b[39msidebarItem(\u001b[32m'Người dùng'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 252 |\u001b[39m           \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(rows)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 253 |\u001b[39m           \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mgetByText(\u001b[33mADMIN_EMAIL\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 254 |\u001b[39m         }\n \u001b[90m 255 |\u001b[39m         \u001b[36mif\u001b[39m (\u001b[36mawait\u001b[39m admin\u001b[33m.\u001b[39msidebarItem(\u001b[32m'Danh mục'\u001b[39m)\u001b[33m.\u001b[39misVisible()\u001b[33m.\u001b[39mcatch(() \u001b[33m=>\u001b[39m \u001b[36mfalse\u001b[39m)) {\n \u001b[90m 256 |\u001b[39m           \u001b[36mawait\u001b[39m admin\u001b[33m.\u001b[39msidebarItem(\u001b[32m'Danh mục'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts:253:58\u001b[22m"
+                    },
+                    {
+                      "location": {
+                        "file": "/home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts",
+                        "column": 35,
+                        "line": 257
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('tbody tr')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m3\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"soft toHaveCount\" locator('tbody tr') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('tbody tr')\u001b[22m\n\u001b[2m    24 × locator resolved to 3 elements\u001b[22m\n\u001b[2m       - unexpected value \"3\"\u001b[22m\n\n\n \u001b[90m 255 |\u001b[39m         \u001b[36mif\u001b[39m (\u001b[36mawait\u001b[39m admin\u001b[33m.\u001b[39msidebarItem(\u001b[32m'Danh mục'\u001b[39m)\u001b[33m.\u001b[39misVisible()\u001b[33m.\u001b[39mcatch(() \u001b[33m=>\u001b[39m \u001b[36mfalse\u001b[39m)) {\n \u001b[90m 256 |\u001b[39m           \u001b[36mawait\u001b[39m admin\u001b[33m.\u001b[39msidebarItem(\u001b[32m'Danh mục'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 257 |\u001b[39m           \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(rows)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 258 |\u001b[39m         }\n \u001b[90m 259 |\u001b[39m         \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 260 |\u001b[39m       }\n\u001b[2m    at /home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts:257:35\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:44:11.177Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:44:11.180Z"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_C-FR14-category-C-9cf2e-hông-đọc-được-dữ-liệu-admin-chromium/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_C-FR14-category-C-9cf2e-hông-đọc-được-dữ-liệu-admin-chromium/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/zinn/zinn/testing/hw04/test-results/23120190_C-FR14-category-C-9cf2e-hông-đọc-được-dữ-liệu-admin-chromium/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/zinn/zinn/testing/hw04/tests/23120190_C-FR14-category.spec.ts",
+                    "column": 44,
+                    "line": 242
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "efb5b644c575ed222aa6-c7cae1097a278a6fc48c",
+          "file": "23120190_C-FR14-category.spec.ts",
+          "line": 67,
+          "column": 3
+        },
+        {
+          "title": "C12 Tên chứa HTML hiển thị an toàn",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:45:02.391Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 673,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:45:02.358Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:45:02.391Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "efb5b644c575ed222aa6-4f0cf9f4c5b7b212ede0",
+          "file": "23120190_C-FR14-category.spec.ts",
+          "line": 67,
+          "column": 3
+        },
+        {
+          "title": "C13 Tên dài ghi observation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:45:03.114Z"
+                },
+                {
+                  "type": "observation",
+                  "description": "C13 name length sent = 100, rows visible = 0"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 528,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:45:03.111Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:45:03.114Z"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "C13 name length sent = 100, rows visible = 0"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "efb5b644c575ed222aa6-dff8073e49bc9ad18e36",
+          "file": "23120190_C-FR14-category.spec.ts",
+          "line": 67,
+          "column": 3
+        },
+        {
+          "title": "C14 Thêm xóa giữ nguyên dữ liệu khác",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "Run by",
+                  "description": "23120190"
+                },
+                {
+                  "type": "Run at",
+                  "description": "2026-12-13T19:45:03.648Z"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 998,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T19:45:03.644Z",
+                  "annotations": [
+                    {
+                      "type": "Run by",
+                      "description": "23120190"
+                    },
+                    {
+                      "type": "Run at",
+                      "description": "2026-12-13T19:45:03.648Z"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "efb5b644c575ed222aa6-02440df56bb491f8a994",
+          "file": "23120190_C-FR14-category.spec.ts",
+          "line": 67,
+          "column": 3
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-13T19:43:55.041Z",
+    "duration": 69673.024,
+    "expected": 11,
+    "skipped": 0,
+    "unexpected": 3,
+    "flaky": 0
+  }
+}

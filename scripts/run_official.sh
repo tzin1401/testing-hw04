@@ -26,6 +26,7 @@ for FEATURE in "${FEATURES[@]}"; do
       exit 1
     fi
     PLAYWRIGHT_HTML_REPORT="$OUT" \
+    PLAYWRIGHT_HTML_TITLE="HW04 – Run by: 23120190" \
     PLAYWRIGHT_JSON_OUTPUT_NAME="$OUT/results.json" \
     PLAYWRIGHT_HTML_OPEN=never \
       npx playwright test "$SPEC" \
@@ -41,10 +42,16 @@ for FEATURE in "${FEATURES[@]}"; do
     fi
 
     mkdir -p "evidence/failures/$FEATURE/$BROWSER"
-    find test-results -name 'test-failed-*.png' -exec cp {} "evidence/failures/$FEATURE/$BROWSER/" \; 2>/dev/null
+    # Mỗi test fail giữ một thư mục riêng để không ghi đè ảnh cùng tên.
+    while IFS= read -r -d '' shot; do
+      dest="evidence/failures/$FEATURE/$BROWSER/$(basename "$(dirname "$shot")")"
+      mkdir -p "$dest"
+      cp "$shot" "$dest/"
+    done < <(find test-results -name 'test-failed-*.png' -print0 2>/dev/null)
 
     STATS=$(node -e '
-      const d = require(process.argv[1]);
+      const fs = require("fs");
+      const d = JSON.parse(fs.readFileSync(process.argv[1], "utf8"));
       const s = d.stats;
       console.log(`pass=${s.expected} fail=${s.unexpected} flaky=${s.flaky} skip=${s.skipped}`);
     ' "$OUT/results.json")

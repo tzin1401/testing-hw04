@@ -19,5 +19,8 @@ logs/
 # Gói nộp
 *.zip
 
+# Nhưng giữ trace đính kèm trong HTML report chính thức
+!reports/**/data/*.zip
+
 # Log HW06 đặt nhầm ở root – không dùng cho HW04
 /AI_LOG.md

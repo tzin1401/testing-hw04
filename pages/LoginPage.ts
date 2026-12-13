@@ -42,8 +42,8 @@ export class LoginPage {
     expect(token).toBeNull();
   }
 
-  async expectLoggedIn(name = 'QA Login'): Promise<void> {
+  async expectLoggedIn(greeting: string): Promise<void> {
     await expect(this.page).toHaveURL(/\/$/);
-    await expect(this.page.locator('header')).toContainText(`Chào, ${name}`);
+    await expect(this.page.locator('header')).toContainText(greeting);
   }
 }

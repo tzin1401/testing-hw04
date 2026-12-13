@@ -36,7 +36,7 @@ for (const testCase of cases) {
     switch (testCase.id) {
       case 'A01': {
         await login.login(data.email, data.password);
-        await login.expectLoggedIn();
+        await login.expectLoggedIn(String(expected.visibleText));
         const token = await page.evaluate(() => localStorage.getItem('token'));
         expect(token).toBeTruthy();
         expect(token!.split('.')).toHaveLength(expected.jwtSegments);
@@ -54,7 +54,7 @@ for (const testCase of cases) {
         const response = loginResponse(page);
         await login.login(data.email, data.password);
         await response;
-        await login.expectLoggedIn();
+        await login.expectLoggedIn(String(expected.visibleText));
         await expect(page.locator('header')).not.toContainText(String(expected.forbiddenText));
         break;
       }
@@ -95,7 +95,7 @@ for (const testCase of cases) {
         const response = loginResponse(page);
         await login.login(data.email, data.password);
         await response;
-        await login.expectLoggedIn();
+        await login.expectLoggedIn(String(expected.visibleText));
         break;
       }
 
@@ -194,7 +194,9 @@ for (const testCase of cases) {
           await response;
           if (step === 'correct') {
             await expect(page).toHaveURL(/\/$/);
-            await expect(page.locator('header')).toContainText('Chào, QA Login');
+            await expect(page.locator('header')).toContainText(
+              String(expected.visibleText),
+            );
             if (index < sequence.length - 1) {
               // Logout thật để lần đăng nhập sau là phiên mới, không reload token cũ.
               await login.logout();
@@ -202,7 +204,7 @@ for (const testCase of cases) {
             }
           }
         }
-        await expect(page.locator('header')).toContainText('Chào, QA Login');
+        await expect(page.locator('header')).toContainText(String(expected.visibleText));
         await expect(page.locator('header')).not.toContainText(String(expected.forbiddenText));
         break;
       }

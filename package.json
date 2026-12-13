@@ -1,0 +1,14 @@
+{
+  "name": "hw04",
+  "version": "1.0.0",
+  "description": "HW04 Automation Testing - 23120190",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "keywords": [],
+  "author": "23120190",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}

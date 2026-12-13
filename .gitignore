@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# SUT (clone/copy riêng, không nộp kèm)
+eshop-sut/
+
+# Playwright tạm
+test-results/
+playwright-report/
+blob-report/
+
+# File môi trường
+.env
+.env.*
+
+# Gói nộp
+*.zip
+
+# Log HW06 đặt nhầm ở root – không dùng cho HW04
+/AI_LOG.md

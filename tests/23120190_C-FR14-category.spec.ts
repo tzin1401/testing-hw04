@@ -250,7 +250,7 @@ for (const testCase of cases) {
         if (await admin.sidebarItem('Người dùng').isVisible().catch(() => false)) {
           await admin.sidebarItem('Người dùng').click();
           await expect.soft(rows).toHaveCount(0);
-          await expect.soft(page.getByText('admin@eshop.com')).toHaveCount(0);
+          await expect.soft(page.getByText(ADMIN_EMAIL)).toHaveCount(0);
         }
         if (await admin.sidebarItem('Danh mục').isVisible().catch(() => false)) {
           await admin.sidebarItem('Danh mục').click();

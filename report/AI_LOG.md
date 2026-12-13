@@ -445,4 +445,27 @@ Sinh viên 23120190. Quy tắc ghi: xem [`agent.md`](../agent.md) mục 1.
 
 ---
 
+## #16 – 2026-12-14 03:14 (giờ VN)
+- **AI tool:** OpenCode (DeepSeek V4.1 Flash Free)
+- **Bước / Feature:** Execute – X4 (tổng hợp kết quả official 9 lượt)
+- **Prompt:**
+  > Execute – X4: tổng hợp kết quả official từ reports/.
+  > 1. Kiểm tra đủ 9 cặp index.html + results.json. Thiếu thì dừng, báo người dùng.
+  > 2. Đọc từng results.json (Playwright JSON reporter). Ghi docs/execution/summary.md:
+  >    - Bảng 9 dòng: feature | browser | tests | passed | failed | skipped | duration | report path.
+  >    - Tổng theo feature và toàn suite.
+  >    - Danh sách fail: test ID | title | expected (từ test design) | actual/error | screenshot path.
+  > 3. Đối chiếu với docs/execution/<FEATURE>-triage.md; cập nhật phân loại nếu cần.
+  > 4. KHÔNG sửa report, KHÔNG chạy lại test, KHÔNG bịa số.
+  > Xong khi: bảng đủ 9 dòng, số liệu khớp JSON, danh sách fail đầy đủ.
+- **AI output:**
+  > - Đủ 9/9 report + JSON (chạy 02:30–02:47 ngày 14/12); tạo `docs/execution/summary.md`.
+  > - Tổng: **126 lượt test, 63 pass / 63 fail, 0 skip**; mỗi browser giống hệt (A 9/5, B 1/13, C 11/3), `flaky = 0`.
+  > - 21 case fail, lặp ở 3 browser; bảng có kỳ vọng lấy từ test design, lỗi thật từ JSON và đường dẫn screenshot (đã kiểm đủ 63 ảnh).
+  > - Cập nhật test design A12/B13 cho khớp oracle đã sửa ở G5 (DOM value, bỏ `min/step` cứng).
+  > - Không sửa report, không chạy lại test.
+- **Human review:** _(để trống – sinh viên tự điền)_
+
+---
+
 <!-- Entry mới thêm bên dưới -->

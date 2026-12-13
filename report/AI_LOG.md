@@ -417,4 +417,32 @@ Sinh viên 23120190. Quy tắc ghi: xem [`agent.md`](../agent.md) mục 1.
 
 ---
 
+## #15 – 2026-12-13 18:02 (giờ VN)
+- **AI tool:** OpenCode (DeepSeek V4.1 Flash Free)
+- **Bước / Feature:** Review – G6 (audit chéo 3 feature trước official)
+- **Prompt:**
+  > Generate – G6: audit chéo 3 feature trước khi chạy official.
+  > Đọc agent.md, PLAN_HW04.md, 3 spec, 3 data, 3 review, playwright.config.ts, fixtures/runInfo.ts.
+  > Kiểm tra:
+  > 1. Đủ 3 feature, mỗi feature ≥12 test automated; tổng ≥36.
+  > 2. Data-driven: không có mảng/object test data hardcode trong spec; data JSON hợp lệ.
+  > 3. ≥3 assertion pattern; liệt kê pattern nào dùng ở đâu.
+  > 4. 3 project browser; metadata "Run by: 23120190"; fixture annotation Run by + Run at ISO.
+  > 5. Không có waitForTimeout tùy tiện; lockout 30s có timeout đủ.
+  > 6. Không có test phụ thuộc thứ tự; cleanup category; context mới.
+  > 7. Không có expected bị sửa theo SUT; không skip/nuốt lỗi.
+  > 8. Không có file nào trong reports/ bị agent tạo.
+  > 9. Commit plan đủ ≥8 commit đụng .spec.ts.
+  > Output docs/review/final-checklist.md: bảng mục | PASS/FAIL | bằng chứng | việc cần làm.
+  > Xong khi: mọi mục PASS hoặc có việc cần làm rõ; kết luận SẴN SÀNG CHẠY OFFICIAL.
+- **AI output:**
+  > - Tạo `docs/review/final-checklist.md`: 7/9 mục PASS, 2 mục FAIL.
+  > - FAIL #2 (Low): A13 hardcode `Chào, QA Login`, C11 hardcode `admin@eshop.com` thay vì data/hằng số.
+  > - FAIL #9: mới có 6/8 commit đụng `.spec.ts`; cần +2 commit trước khi nộp.
+  > - PASS: 42 case automated (126 test/3 browser), 4 nhóm assertion, 3 browser + metadata + annotation, chỉ 1 `waitForTimeout` có lý do, cleanup C qua API, data không bị sửa từ G2, không có `reports/`.
+  > - Kết luận: **SẴN SÀNG CHẠY OFFICIAL**, chưa sẵn sàng nộp cho tới khi có X0 script và +2 commit spec.
+- **Human review:** _(để trống – sinh viên tự điền)_
+
+---
+
 <!-- Entry mới thêm bên dưới -->

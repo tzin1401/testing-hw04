@@ -39,3 +39,19 @@ Playwright ghi `test-results/23120190_A-FR02-login-<case>-chromium/test-failed-1
 ## 5. Kết luận
 
 Spec chạy hết 14 case, không lỗi cú pháp, không lỗi selector. 5 fail đều là bug thật của SUT, có đối chiếu SRS; đủ điều kiện chuyển sang G4 (audit độc lập).
+
+## 6. G5 – sau khi fix review (2026-12-13)
+
+Lệnh: `npx playwright test tests/23120190_A-FR02-login.spec.ts --project=chromium --reporter=line`
+Kết quả: **9 pass / 5 fail** (A03, A06, A07, A12, A13), ~1,5 phút. Không đổi expected, không skip.
+
+| Finding | Đã làm | Trạng thái |
+|---|---|---|
+| AF-01 | `loginResponse` bỏ timeout 2 giây + `.catch(null)`, chờ mặc định 10 giây; A07/A08/A09 không chờ response vì browser phải chặn submit | Fixed |
+| AF-02 | Thêm `LoginPage.logout()` (bấm `Thoát`, assert token `localStorage` bị xóa); A13 logout thật rồi mới đăng nhập lại, thêm assert header `Chào, QA Login` | Fixed |
+| AF-03 | A12 đọc `input.value` bằng `evaluateAll`, assert không có input `type=text` chứa mật khẩu; `getByText` chỉ còn là kiểm tra phụ | Fixed |
+| AF-04 | A06 chờ `waitMs + 2000` (33 giây) thay vì đúng 31 giây | Fixed |
+| AF-05 | A12 dùng `expected.fieldType` thay vì hardcode `'password'` | Fixed |
+| AF-06 | Chưa dọn user tạo qua API; official run phải reseed DB trước khi chạy | Giữ nguyên (Low) |
+
+Ghi chú A13: test dừng ở lần đúng đầu tiên sau 2 lần sai vì SUT khóa ngay (bộ đếm +2/lần, ngưỡng `>=3`, khóa 180 giây). Đây là bug FR-02 thật, không phải lỗi test; nhánh logout chưa chạy được trên SUT này nhưng vẫn giữ trong spec để kiểm khi SUT sửa.

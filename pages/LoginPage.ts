@@ -35,6 +35,13 @@ export class LoginPage {
     await this.submitButton().click();
   }
 
+  async logout(): Promise<void> {
+    await this.page.getByRole('button', { name: 'Thoát' }).click();
+    await expect(this.page.getByRole('link', { name: 'Đăng nhập' })).toBeVisible();
+    const token = await this.page.evaluate(() => localStorage.getItem('token'));
+    expect(token).toBeNull();
+  }
+
   async expectLoggedIn(name = 'QA Login'): Promise<void> {
     await expect(this.page).toHaveURL(/\/$/);
     await expect(this.page.locator('header')).toContainText(`Chào, ${name}`);

@@ -5,14 +5,12 @@ import { LoginPage } from '../pages/LoginPage';
 
 const cases = loadCases('A-FR02.cases.json');
 
-function loginResponse(page: import('@playwright/test').Page) {
-  return page
-    .waitForResponse(
-      (response) =>
-        response.url().includes('/api/login') && response.request().method() === 'POST',
-      { timeout: 2000 },
-    )
-    .catch(() => null);
+function loginResponse(page: import('@playwright/test').Page, timeout = 10_000) {
+  return page.waitForResponse(
+    (response) =>
+      response.url().includes('/api/login') && response.request().method() === 'POST',
+    { timeout },
+  );
 }
 
 for (const testCase of cases) {
@@ -91,8 +89,8 @@ for (const testCase of cases) {
         }
         await expect(login.error()).toBeVisible();
 
-        // Ngoại lệ duy nhất được phép: chờ hết khóa 30 giây.
-        await page.waitForTimeout(data.waitMs);
+        // Ngoại lệ duy nhất được phép: chờ hết khóa 30 giây (+2 giây biên).
+        await page.waitForTimeout(Number(data.waitMs) + 2000);
 
         const response = loginResponse(page);
         await login.login(data.email, data.password);
@@ -103,18 +101,15 @@ for (const testCase of cases) {
 
       case 'A07': {
         await expect.soft(login.emailInput()).toHaveAttribute('type', String(expected.fieldType));
-        const response = loginResponse(page);
         await login.login(data.email, data.password);
-        await response;
+        // Không chờ response: browser phải chặn submit nên request count là oracle.
         expect(loginRequests).toBe(expected.loginRequestCount);
         await expect(page).toHaveURL(/\/login/);
         break;
       }
 
       case 'A08': {
-        const response = loginResponse(page);
         await login.login(data.email, data.password);
-        await response;
         expect(loginRequests).toBe(expected.loginRequestCount);
         const valueMissing = await login
           .emailInput()
@@ -124,9 +119,7 @@ for (const testCase of cases) {
       }
 
       case 'A09': {
-        const response = loginResponse(page);
         await login.login(data.email, data.password);
-        await response;
         expect(loginRequests).toBe(expected.loginRequestCount);
         const valueMissing = await login
           .passwordInput()
@@ -170,8 +163,21 @@ for (const testCase of cases) {
       }
 
       case 'A12': {
-        await expect.soft(login.passwordInput()).toHaveAttribute('type', 'password');
+        await expect.soft(login.passwordInput()).toHaveAttribute(
+          'type',
+          String(expected.fieldType),
+        );
         await login.passwordInput().fill(data.password);
+        // Input value không phải text node: phải đọc DOM để phát hiện type=text.
+        const plaintextInputs = await page.locator('input').evaluateAll(
+          (inputs, secret) =>
+            inputs.filter((input) => {
+              const element = input as HTMLInputElement;
+              return element.value === secret && element.type !== 'password';
+            }).length,
+          data.password,
+        );
+        expect(plaintextInputs).toBe(0);
         await expect(page.getByText(data.password)).toHaveCount(0);
         break;
       }
@@ -188,8 +194,11 @@ for (const testCase of cases) {
           await response;
           if (step === 'correct') {
             await expect(page).toHaveURL(/\/$/);
+            await expect(page.locator('header')).toContainText('Chào, QA Login');
             if (index < sequence.length - 1) {
-              await page.goto('/login');
+              // Logout thật để lần đăng nhập sau là phiên mới, không reload token cũ.
+              await login.logout();
+              await login.goto();
             }
           }
         }

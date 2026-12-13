@@ -1,0 +1,355 @@
+{
+  "feature": "A-FR02",
+  "notes": "Placeholder {unique} được helper thay bằng runId duy nhất. Tài khoản fresh tạo qua API trước test. Không chứa mật khẩu seed.",
+  "cases": [
+    {
+      "id": "A01",
+      "title": "Đăng nhập đúng trả token và chuyển trang chủ",
+      "type": "positive",
+      "requirement": "FR-02",
+      "requirementRef": "A-R01, A-R09",
+      "data": {
+        "accountMode": "fresh",
+        "email": "qa.login.{unique}.a01@eshop.com",
+        "password": "Qa1234!x",
+        "wrongPassword": "Wrong123!",
+        "wrongAttempts": 0,
+        "waitMs": 0
+      },
+      "expected": {
+        "url": "/",
+        "visibleText": "Chào, QA Login",
+        "count": null,
+        "value": null,
+        "message": null,
+        "assertion": "url",
+        "tokenStorageKey": "token",
+        "jwtSegments": 3
+      }
+    },
+    {
+      "id": "A02",
+      "title": "Sai mật khẩu 1 lần chưa khóa",
+      "type": "negative",
+      "requirement": "FR-02",
+      "requirementRef": "A-R02, A-R12",
+      "data": {
+        "accountMode": "fresh",
+        "email": "qa.login.{unique}.a02@eshop.com",
+        "password": "Qa1234!x",
+        "wrongPassword": "Wrong123!",
+        "wrongAttempts": 1,
+        "waitMs": 0
+      },
+      "expected": {
+        "url": "/",
+        "visibleText": "Chào, QA Login",
+        "count": null,
+        "value": null,
+        "message": "Đăng nhập thất bại",
+        "assertion": "text",
+        "forbiddenText": "khóa"
+      }
+    },
+    {
+      "id": "A03",
+      "title": "Sai mật khẩu 2 lần vẫn chưa khóa",
+      "type": "negative",
+      "requirement": "FR-02",
+      "requirementRef": "A-R02",
+      "data": {
+        "accountMode": "fresh",
+        "email": "qa.login.{unique}.a03@eshop.com",
+        "password": "Qa1234!x",
+        "wrongPassword": "Wrong123!",
+        "wrongAttempts": 2,
+        "waitMs": 0
+      },
+      "expected": {
+        "url": "/",
+        "visibleText": "Chào, QA Login",
+        "count": null,
+        "value": null,
+        "message": "Đăng nhập thất bại",
+        "assertion": "text",
+        "forbiddenText": "khóa"
+      }
+    },
+    {
+      "id": "A04",
+      "title": "Sai lần thứ 3 khóa tài khoản",
+      "type": "negative",
+      "requirement": "FR-02",
+      "requirementRef": "A-R02, A-R03",
+      "data": {
+        "accountMode": "fresh",
+        "email": "qa.login.{unique}.a04@eshop.com",
+        "password": "Qa1234!x",
+        "wrongPassword": "Wrong123!",
+        "wrongAttempts": 3,
+        "waitMs": 0
+      },
+      "expected": {
+        "url": "/login",
+        "visibleText": null,
+        "count": null,
+        "value": null,
+        "message": "Đăng nhập thất bại",
+        "assertion": "url",
+        "correctRejected": true
+      }
+    },
+    {
+      "id": "A05",
+      "title": "Đúng mật khẩu trong lúc khóa bị từ chối",
+      "type": "negative",
+      "requirement": "FR-02",
+      "requirementRef": "A-R03",
+      "data": {
+        "accountMode": "fresh",
+        "email": "qa.login.{unique}.a05@eshop.com",
+        "password": "Qa1234!x",
+        "wrongPassword": "Wrong123!",
+        "wrongAttempts": 3,
+        "waitMs": 0
+      },
+      "expected": {
+        "url": "/login",
+        "visibleText": null,
+        "count": null,
+        "value": null,
+        "message": "Đăng nhập thất bại",
+        "assertion": "text",
+        "notVisibleText": "Chào"
+      }
+    },
+    {
+      "id": "A06",
+      "title": "Hết 30 giây đăng nhập lại thành công",
+      "type": "edge",
+      "requirement": "FR-02",
+      "requirementRef": "A-R04",
+      "data": {
+        "accountMode": "fresh",
+        "email": "qa.login.{unique}.a06@eshop.com",
+        "password": "Qa1234!x",
+        "wrongPassword": "Wrong123!",
+        "wrongAttempts": 3,
+        "waitMs": 31000
+      },
+      "expected": {
+        "url": "/",
+        "visibleText": "Chào, QA Login",
+        "count": null,
+        "value": null,
+        "message": null,
+        "assertion": "url"
+      }
+    },
+    {
+      "id": "A07",
+      "title": "Email sai format bị chặn, không gửi request",
+      "type": "negative",
+      "requirement": "FR-02",
+      "requirementRef": "A-R05",
+      "data": {
+        "accountMode": "none",
+        "email": "abc",
+        "password": "Qa1234!x",
+        "wrongPassword": null,
+        "wrongAttempts": 0,
+        "waitMs": 500
+      },
+      "expected": {
+        "url": "/login",
+        "visibleText": null,
+        "count": 0,
+        "value": null,
+        "message": null,
+        "assertion": "value",
+        "fieldType": "email",
+        "loginRequestCount": 0
+      }
+    },
+    {
+      "id": "A08",
+      "title": "Email rỗng bị chặn",
+      "type": "negative",
+      "requirement": "FR-22",
+      "requirementRef": "A-R06",
+      "data": {
+        "accountMode": "none",
+        "email": "",
+        "password": "Qa1234!x",
+        "wrongPassword": null,
+        "wrongAttempts": 0,
+        "waitMs": 500
+      },
+      "expected": {
+        "url": "/login",
+        "visibleText": null,
+        "count": 0,
+        "value": null,
+        "message": null,
+        "assertion": "value",
+        "fieldType": "email",
+        "validity": "valueMissing",
+        "loginRequestCount": 0
+      }
+    },
+    {
+      "id": "A09",
+      "title": "Password rỗng bị chặn",
+      "type": "negative",
+      "requirement": "FR-22",
+      "requirementRef": "A-R06",
+      "data": {
+        "accountMode": "none",
+        "email": "qa.empty.{unique}.a09@eshop.com",
+        "password": "",
+        "wrongPassword": null,
+        "wrongAttempts": 0,
+        "waitMs": 500
+      },
+      "expected": {
+        "url": "/login",
+        "visibleText": null,
+        "count": 0,
+        "value": null,
+        "message": null,
+        "assertion": "value",
+        "fieldType": "password",
+        "validity": "valueMissing",
+        "loginRequestCount": 0
+      }
+    },
+    {
+      "id": "A10",
+      "title": "Email không tồn tại trả lỗi chung",
+      "type": "negative",
+      "requirement": "FR-02",
+      "requirementRef": "A-R07",
+      "data": {
+        "accountMode": "none",
+        "email": "qa.nonexistent.{unique}.a10@eshop.com",
+        "password": "Whatever1!",
+        "wrongPassword": null,
+        "wrongAttempts": 0,
+        "waitMs": 0
+      },
+      "expected": {
+        "url": "/login",
+        "visibleText": null,
+        "count": null,
+        "value": null,
+        "message": "Đăng nhập thất bại",
+        "assertion": "text",
+        "forbiddenTexts": ["không tồn tại", "sai mật khẩu", "not found"]
+      }
+    },
+    {
+      "id": "A11",
+      "title": "Sai mật khẩu và email không tồn tại cùng thông báo",
+      "type": "negative",
+      "requirement": "FR-02",
+      "requirementRef": "A-R07",
+      "data": {
+        "accountMode": "fresh",
+        "email": "qa.login.{unique}.a11@eshop.com",
+        "password": "Qa1234!x",
+        "wrongPassword": "Wrong123!",
+        "wrongAttempts": 1,
+        "waitMs": 0,
+        "unknownEmail": "qa.nonexistent.{unique}.a11@eshop.com"
+      },
+      "expected": {
+        "url": "/login",
+        "visibleText": null,
+        "count": null,
+        "value": null,
+        "message": null,
+        "assertion": "soft",
+        "messagesEqual": true,
+        "forbiddenTexts": ["không tồn tại", "sai mật khẩu", "not found"]
+      }
+    },
+    {
+      "id": "A12",
+      "title": "Password không hiển thị plaintext",
+      "type": "negative",
+      "requirement": "FR-22",
+      "requirementRef": "A-R08",
+      "data": {
+        "accountMode": "none",
+        "email": "qa.login.{unique}.a12@eshop.com",
+        "password": "Qa1234!x",
+        "wrongPassword": null,
+        "wrongAttempts": 0,
+        "waitMs": 0
+      },
+      "expected": {
+        "url": "/login",
+        "visibleText": null,
+        "count": 0,
+        "value": null,
+        "message": null,
+        "assertion": "count",
+        "fieldType": "password",
+        "plaintextVisible": false
+      }
+    },
+    {
+      "id": "A13",
+      "title": "Đăng nhập đúng reset bộ đếm",
+      "type": "edge",
+      "requirement": "FR-02",
+      "requirementRef": "A-R10",
+      "data": {
+        "accountMode": "fresh",
+        "email": "qa.login.{unique}.a13@eshop.com",
+        "password": "Qa1234!x",
+        "wrongPassword": "Wrong123!",
+        "wrongAttempts": 0,
+        "waitMs": 0,
+        "sequence": ["wrong", "wrong", "correct", "wrong", "wrong", "correct"]
+      },
+      "expected": {
+        "url": "/",
+        "visibleText": "Chào, QA Login",
+        "count": null,
+        "value": null,
+        "message": null,
+        "assertion": "text",
+        "bothLoginsSucceed": true,
+        "forbiddenText": "khóa"
+      }
+    },
+    {
+      "id": "A14",
+      "title": "Token được lưu và gửi trong header Authorization",
+      "type": "positive",
+      "requirement": "FR-02",
+      "requirementRef": "A-R01, A-R09",
+      "data": {
+        "accountMode": "fresh",
+        "email": "qa.login.{unique}.a14@eshop.com",
+        "password": "Qa1234!x",
+        "wrongPassword": null,
+        "wrongAttempts": 0,
+        "waitMs": 0
+      },
+      "expected": {
+        "url": "/",
+        "visibleText": null,
+        "count": null,
+        "value": null,
+        "message": null,
+        "assertion": "value",
+        "tokenStorageKey": "token",
+        "authHeaderPrefix": "Bearer ",
+        "jwtSegments": 3,
+        "requestUrl": "/api/users/me"
+      }
+    }
+  ]
+}

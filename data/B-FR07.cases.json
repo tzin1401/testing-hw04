@@ -1,0 +1,361 @@
+{
+  "feature": "B-FR07",
+  "notes": "Placeholder {unique} không dùng trong input nhưng giữ schema thống nhất. Giỏ hàng là state trong bộ nhớ; test điều hướng bằng link SPA, không reload.",
+  "cases": [
+    {
+      "id": "B01",
+      "title": "Giỏ trống có message và hình minh họa",
+      "type": "positive",
+      "requirement": "FR-07",
+      "requirementRef": "B-R01",
+      "data": {
+        "action": "open-cart",
+        "productId": null,
+        "productName": null,
+        "unitPrice": null,
+        "quantity": null,
+        "addCount": 0
+      },
+      "expected": {
+        "url": "/cart",
+        "visibleText": "Giỏ hàng của bạn đang trống",
+        "count": null,
+        "value": null,
+        "message": null,
+        "assertion": "text",
+        "illustration": true,
+        "linkText": "Tiếp tục mua sắm"
+      }
+    },
+    {
+      "id": "B02",
+      "title": "Click đầu tiên thêm sản phẩm và có feedback",
+      "type": "positive",
+      "requirement": "FR-07",
+      "requirementRef": "B-R03, B-R12",
+      "data": {
+        "action": "add-once",
+        "productId": 1,
+        "productName": "iPhone 15 Pro Max",
+        "unitPrice": 30000000,
+        "quantity": 1,
+        "addCount": 1
+      },
+      "expected": {
+        "url": "/product/1",
+        "visibleText": "Đã thêm",
+        "count": 1,
+        "value": null,
+        "message": null,
+        "assertion": "text",
+        "feedback": true,
+        "rowCount": 1
+      }
+    },
+    {
+      "id": "B03",
+      "title": "Thêm cùng sản phẩm lần 2 tăng số lượng",
+      "type": "positive",
+      "requirement": "FR-07",
+      "requirementRef": "B-R04",
+      "data": {
+        "action": "add-same-twice",
+        "productId": 1,
+        "productName": "iPhone 15 Pro Max",
+        "unitPrice": 30000000,
+        "quantity": 1,
+        "addCount": 2
+      },
+      "expected": {
+        "url": "/cart",
+        "visibleText": "iPhone 15 Pro Max",
+        "count": 1,
+        "value": 2,
+        "message": null,
+        "assertion": "count",
+        "rowCount": 1,
+        "quantity": 2,
+        "lineTotal": "60,000,000 ₫"
+      }
+    },
+    {
+      "id": "B04",
+      "title": "Nút + tăng số lượng",
+      "type": "positive",
+      "requirement": "FR-07",
+      "requirementRef": "B-R05",
+      "data": {
+        "action": "plus",
+        "productId": 1,
+        "productName": "iPhone 15 Pro Max",
+        "unitPrice": 30000000,
+        "quantity": 1,
+        "addCount": 1
+      },
+      "expected": {
+        "url": "/cart",
+        "visibleText": "iPhone 15 Pro Max",
+        "count": null,
+        "value": 2,
+        "message": null,
+        "assertion": "value",
+        "quantity": 2,
+        "lineTotal": "60,000,000 ₫",
+        "badge": "2"
+      }
+    },
+    {
+      "id": "B05",
+      "title": "Nút - giảm số lượng",
+      "type": "positive",
+      "requirement": "FR-07",
+      "requirementRef": "B-R05",
+      "data": {
+        "action": "minus",
+        "productId": 1,
+        "productName": "iPhone 15 Pro Max",
+        "unitPrice": 30000000,
+        "quantity": 2,
+        "addCount": 1
+      },
+      "expected": {
+        "url": "/cart",
+        "visibleText": "iPhone 15 Pro Max",
+        "count": null,
+        "value": 1,
+        "message": null,
+        "assertion": "value",
+        "quantity": 1,
+        "lineTotal": "30,000,000 ₫"
+      }
+    },
+    {
+      "id": "B06",
+      "title": "Số lượng không giảm dưới 1",
+      "type": "edge",
+      "requirement": "FR-07",
+      "requirementRef": "B-R06",
+      "data": {
+        "action": "minus-at-min",
+        "productId": 1,
+        "productName": "iPhone 15 Pro Max",
+        "unitPrice": 30000000,
+        "quantity": 1,
+        "addCount": 1
+      },
+      "expected": {
+        "url": "/cart",
+        "visibleText": "iPhone 15 Pro Max",
+        "count": 1,
+        "value": 1,
+        "message": null,
+        "assertion": "count",
+        "quantity": 1,
+        "minusDisabled": true
+      }
+    },
+    {
+      "id": "B07",
+      "title": "Thành tiền từng dòng bằng giá nhân số lượng",
+      "type": "positive",
+      "requirement": "FR-07",
+      "requirementRef": "B-R07, B-R14",
+      "data": {
+        "action": "add-with-quantity",
+        "productId": 3,
+        "productName": "MacBook Pro M3",
+        "unitPrice": 45000000,
+        "quantity": 3,
+        "addCount": 1
+      },
+      "expected": {
+        "url": "/cart",
+        "visibleText": "135,000,000 ₫",
+        "count": null,
+        "value": "45,000,000 ₫",
+        "message": null,
+        "assertion": "text",
+        "lineTotal": "135,000,000 ₫",
+        "unitPriceText": "45,000,000 ₫"
+      }
+    },
+    {
+      "id": "B08",
+      "title": "Tổng tiền đúng nhãn Tổng cộng",
+      "type": "positive",
+      "requirement": "FR-07",
+      "requirementRef": "B-R08",
+      "data": {
+        "action": "multi-item",
+        "productId": null,
+        "productName": null,
+        "unitPrice": null,
+        "quantity": null,
+        "addCount": 2,
+        "items": [
+          { "productId": 1, "quantity": 2, "unitPrice": 30000000 },
+          { "productId": 2, "quantity": 1, "unitPrice": 28000000 }
+        ]
+      },
+      "expected": {
+        "url": "/cart",
+        "visibleText": "Tổng cộng",
+        "count": null,
+        "value": "88,000,000 ₫",
+        "message": null,
+        "assertion": "poll",
+        "total": "88,000,000 ₫",
+        "forbiddenText": "Tổng tạm tính"
+      }
+    },
+    {
+      "id": "B09",
+      "title": "Hủy dialog xóa thì sản phẩm còn",
+      "type": "negative",
+      "requirement": "FR-07",
+      "requirementRef": "B-R09",
+      "data": {
+        "action": "remove-cancel",
+        "productId": 1,
+        "productName": "iPhone 15 Pro Max",
+        "unitPrice": 30000000,
+        "quantity": 1,
+        "addCount": 1
+      },
+      "expected": {
+        "url": "/cart",
+        "visibleText": "iPhone 15 Pro Max",
+        "count": 1,
+        "value": null,
+        "message": null,
+        "assertion": "count",
+        "dialog": true,
+        "rowCountAfterCancel": 1
+      }
+    },
+    {
+      "id": "B10",
+      "title": "Đồng ý dialog xóa thì sản phẩm mất",
+      "type": "positive",
+      "requirement": "FR-07",
+      "requirementRef": "B-R09",
+      "data": {
+        "action": "remove-confirm",
+        "productId": 1,
+        "productName": "iPhone 15 Pro Max",
+        "unitPrice": 30000000,
+        "quantity": 1,
+        "addCount": 1
+      },
+      "expected": {
+        "url": "/cart",
+        "visibleText": "trống",
+        "count": 0,
+        "value": null,
+        "message": null,
+        "assertion": "count",
+        "dialog": true,
+        "emptyText": "trống"
+      }
+    },
+    {
+      "id": "B11",
+      "title": "Nút Tiếp tục mua sắm về trang chủ",
+      "type": "positive",
+      "requirement": "FR-07",
+      "requirementRef": "B-R10",
+      "data": {
+        "action": "continue",
+        "productId": 1,
+        "productName": "iPhone 15 Pro Max",
+        "unitPrice": 30000000,
+        "quantity": 1,
+        "addCount": 1
+      },
+      "expected": {
+        "url": "/",
+        "visibleText": "Danh sách sản phẩm",
+        "count": null,
+        "value": null,
+        "message": null,
+        "assertion": "url",
+        "linkText": "Tiếp tục mua sắm"
+      }
+    },
+    {
+      "id": "B12",
+      "title": "Badge số lượng trên navbar",
+      "type": "positive",
+      "requirement": "FR-23",
+      "requirementRef": "B-R11",
+      "data": {
+        "action": "badge",
+        "productId": 1,
+        "productName": "iPhone 15 Pro Max",
+        "unitPrice": 30000000,
+        "quantity": 2,
+        "addCount": 1
+      },
+      "expected": {
+        "url": "/product/1",
+        "visibleText": "2",
+        "count": null,
+        "value": "2",
+        "message": null,
+        "assertion": "text",
+        "badgeText": "2"
+      }
+    },
+    {
+      "id": "B13",
+      "title": "Quantity 0 âm thập phân bị chặn",
+      "type": "negative",
+      "requirement": "FR-06",
+      "requirementRef": "B-R13",
+      "data": {
+        "action": "invalid-quantity",
+        "productId": 1,
+        "productName": "iPhone 15 Pro Max",
+        "unitPrice": 30000000,
+        "quantity": 1,
+        "addCount": 1,
+        "invalidQuantities": [0, -1, 1.5]
+      },
+      "expected": {
+        "url": "/product/1",
+        "visibleText": "iPhone 15 Pro Max",
+        "count": null,
+        "value": "1",
+        "message": null,
+        "assertion": "value",
+        "inputMin": "1",
+        "inputStep": "1",
+        "quantityAtLeast": 1
+      }
+    },
+    {
+      "id": "B14",
+      "title": "Tiêu đề cột đúng SRS",
+      "type": "positive",
+      "requirement": "FR-07",
+      "requirementRef": "B-R02",
+      "data": {
+        "action": "headers",
+        "productId": 1,
+        "productName": "iPhone 15 Pro Max",
+        "unitPrice": 30000000,
+        "quantity": 1,
+        "addCount": 1
+      },
+      "expected": {
+        "url": "/cart",
+        "visibleText": "Sản phẩm",
+        "count": 5,
+        "value": ["Sản phẩm", "Đơn giá", "Số lượng", "Thành tiền", "Thao tác"],
+        "message": null,
+        "assertion": "value",
+        "headers": ["Sản phẩm", "Đơn giá", "Số lượng", "Thành tiền", "Thao tác"]
+      }
+    }
+  ]
+}

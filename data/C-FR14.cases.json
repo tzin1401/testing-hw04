@@ -1,0 +1,323 @@
+{
+  "feature": "C-FR14",
+  "notes": "Placeholder {unique} được helper thay bằng runId. Tài khoản admin/user đọc từ biến môi trường, không lưu mật khẩu seed trong JSON. C07 và C13 là observation.",
+  "cases": [
+    {
+      "id": "C01",
+      "title": "Admin login và mở tab Danh mục",
+      "type": "positive",
+      "requirement": "FR-12",
+      "requirementRef": "C-R01, C-R02",
+      "data": {
+        "account": "admin",
+        "action": "login-open-categories",
+        "categoryName": null
+      },
+      "expected": {
+        "url": "http://localhost:5174/",
+        "visibleText": "Quản lý Danh mục",
+        "count": 3,
+        "value": null,
+        "message": null,
+        "assertion": "text",
+        "rowCount": 3
+      }
+    },
+    {
+      "id": "C02",
+      "title": "Danh sách seed hiển thị ID và tên",
+      "type": "positive",
+      "requirement": "FR-14",
+      "requirementRef": "C-R02",
+      "data": {
+        "account": "admin",
+        "action": "list",
+        "categoryName": null
+      },
+      "expected": {
+        "url": "http://localhost:5174/",
+        "visibleText": "Điện thoại",
+        "count": 3,
+        "value": ["Điện thoại", "Laptop", "Phụ kiện"],
+        "message": null,
+        "assertion": "count",
+        "seedNames": ["Điện thoại", "Laptop", "Phụ kiện"]
+      }
+    },
+    {
+      "id": "C03",
+      "title": "Thêm danh mục hợp lệ",
+      "type": "positive",
+      "requirement": "FR-14",
+      "requirementRef": "C-R03",
+      "data": {
+        "account": "admin",
+        "action": "add",
+        "categoryName": "QA14_{unique}_C03"
+      },
+      "expected": {
+        "url": "http://localhost:5174/",
+        "visibleText": "QA14_{unique}_C03",
+        "count": 1,
+        "value": "",
+        "message": null,
+        "assertion": "count",
+        "countDelta": 1,
+        "inputValue": ""
+      }
+    },
+    {
+      "id": "C04",
+      "title": "Danh mục mới còn sau reload",
+      "type": "positive",
+      "requirement": "FR-14",
+      "requirementRef": "C-R04",
+      "data": {
+        "account": "admin",
+        "action": "add-reload",
+        "categoryName": "QA14_{unique}_C04"
+      },
+      "expected": {
+        "url": "http://localhost:5174/",
+        "visibleText": "QA14_{unique}_C04",
+        "count": null,
+        "value": null,
+        "message": null,
+        "assertion": "text",
+        "afterReload": true
+      }
+    },
+    {
+      "id": "C05",
+      "title": "Tên rỗng không tạo danh mục",
+      "type": "negative",
+      "requirement": "FR-14",
+      "requirementRef": "C-R05",
+      "data": {
+        "account": "admin",
+        "action": "add-empty",
+        "categoryName": ""
+      },
+      "expected": {
+        "url": "http://localhost:5174/",
+        "visibleText": null,
+        "count": 0,
+        "value": null,
+        "message": null,
+        "assertion": "count",
+        "countDelta": 0,
+        "errorVisible": true,
+        "emptyRows": 0
+      }
+    },
+    {
+      "id": "C06",
+      "title": "Tên toàn khoảng trắng không tạo",
+      "type": "negative",
+      "requirement": "FR-14",
+      "requirementRef": "C-R06",
+      "data": {
+        "account": "admin",
+        "action": "add-whitespace",
+        "categoryName": "   "
+      },
+      "expected": {
+        "url": "http://localhost:5174/",
+        "visibleText": null,
+        "count": 0,
+        "value": null,
+        "message": null,
+        "assertion": "count",
+        "countDelta": 0,
+        "errorVisible": true
+      }
+    },
+    {
+      "id": "C07",
+      "title": "Tên trùng ghi observation",
+      "type": "edge",
+      "requirement": "FR-14",
+      "requirementRef": "C-R07",
+      "data": {
+        "account": "admin",
+        "action": "add-duplicate",
+        "categoryName": "QA14_{unique}_C07",
+        "observation": true
+      },
+      "expected": {
+        "url": "http://localhost:5174/",
+        "visibleText": "QA14_{unique}_C07",
+        "count": null,
+        "value": null,
+        "message": null,
+        "assertion": "soft",
+        "minCount": 1,
+        "stable": true,
+        "observation": true
+      }
+    },
+    {
+      "id": "C08",
+      "title": "Xóa danh mục được chọn",
+      "type": "positive",
+      "requirement": "FR-14",
+      "requirementRef": "C-R08",
+      "data": {
+        "account": "admin",
+        "action": "delete",
+        "categoryName": "QA14_{unique}_C08"
+      },
+      "expected": {
+        "url": "http://localhost:5174/",
+        "visibleText": null,
+        "count": 0,
+        "value": null,
+        "message": null,
+        "assertion": "count",
+        "countDelta": -1,
+        "notVisible": "QA14_{unique}_C08"
+      }
+    },
+    {
+      "id": "C09",
+      "title": "Xóa chỉ ảnh hưởng danh mục được chọn",
+      "type": "positive",
+      "requirement": "FR-14",
+      "requirementRef": "C-R09",
+      "data": {
+        "account": "admin",
+        "action": "delete-one",
+        "categoryName": "QA14_{unique}_C09A",
+        "categoryNameB": "QA14_{unique}_C09B"
+      },
+      "expected": {
+        "url": "http://localhost:5174/",
+        "visibleText": "QA14_{unique}_C09B",
+        "count": null,
+        "value": null,
+        "message": null,
+        "assertion": "text",
+        "notVisible": "QA14_{unique}_C09A",
+        "visible": "QA14_{unique}_C09B",
+        "seedVisible": true
+      }
+    },
+    {
+      "id": "C10",
+      "title": "User thường không vào được Admin UI",
+      "type": "negative",
+      "requirement": "FR-12",
+      "requirementRef": "C-R01, C-R10",
+      "data": {
+        "account": "user",
+        "action": "login-admin-ui",
+        "categoryName": null
+      },
+      "expected": {
+        "url": "http://localhost:5174/",
+        "visibleText": "Login",
+        "count": 0,
+        "value": null,
+        "message": "Bạn không phải là admin!",
+        "assertion": "text",
+        "dialog": "Bạn không phải là admin!",
+        "headingCount": 0
+      }
+    },
+    {
+      "id": "C11",
+      "title": "User token không đọc được dữ liệu admin",
+      "type": "negative",
+      "requirement": "FR-12",
+      "requirementRef": "C-R11",
+      "data": {
+        "account": "user",
+        "action": "inject-token",
+        "categoryName": null,
+        "tokenKey": "adminToken"
+      },
+      "expected": {
+        "url": "http://localhost:5174/",
+        "visibleText": "Login",
+        "count": 0,
+        "value": null,
+        "message": null,
+        "assertion": "count",
+        "headingCount": 0,
+        "loginButtonVisible": true,
+        "forbiddenText": "admin@eshop.com"
+      }
+    },
+    {
+      "id": "C12",
+      "title": "Tên chứa HTML hiển thị an toàn",
+      "type": "negative",
+      "requirement": "SEC-04",
+      "requirementRef": "C-R12",
+      "data": {
+        "account": "admin",
+        "action": "add-xss",
+        "categoryName": "<b>QA14</b><img src=x onerror=\"window.__xss=1\">"
+      },
+      "expected": {
+        "url": "http://localhost:5174/",
+        "visibleText": "<b>QA14</b><img src=x onerror=\"window.__xss=1\">",
+        "count": 0,
+        "value": "<b>QA14</b><img src=x onerror=\"window.__xss=1\">",
+        "message": null,
+        "assertion": "value",
+        "cellText": "<b>QA14</b><img src=x onerror=\"window.__xss=1\">",
+        "injectedTags": 0,
+        "xssFlagUndefined": true
+      }
+    },
+    {
+      "id": "C13",
+      "title": "Tên dài ghi observation",
+      "type": "edge",
+      "requirement": "FR-14",
+      "requirementRef": "C-R13",
+      "data": {
+        "account": "admin",
+        "action": "add-long",
+        "categoryName": null,
+        "categoryNamePrefix": "QA14_{unique}_C13_",
+        "categoryNameLength": 100,
+        "observation": true
+      },
+      "expected": {
+        "url": "http://localhost:5174/",
+        "visibleText": "QA14_{unique}_C13_",
+        "count": null,
+        "value": null,
+        "message": null,
+        "assertion": "text",
+        "stable": true,
+        "observation": true
+      }
+    },
+    {
+      "id": "C14",
+      "title": "Thêm xóa giữ nguyên dữ liệu khác",
+      "type": "positive",
+      "requirement": "FR-14",
+      "requirementRef": "C-R14",
+      "data": {
+        "account": "admin",
+        "action": "count-invariant",
+        "categoryName": "QA14_{unique}_C14"
+      },
+      "expected": {
+        "url": "http://localhost:5174/",
+        "visibleText": "Điện thoại",
+        "count": null,
+        "value": null,
+        "message": null,
+        "assertion": "poll",
+        "countDeltaAdd": 1,
+        "countDeltaDelete": -1,
+        "seedVisible": true
+      }
+    }
+  ]
+}

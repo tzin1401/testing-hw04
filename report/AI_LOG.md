@@ -358,4 +358,63 @@ Sinh viên 23120190. Quy tắc ghi: xem [`agent.md`](../agent.md) mục 1.
 
 ---
 
+## #12 – 2026-12-13 17:50 (giờ VN)
+- **AI tool:** OpenCode (DeepSeek V4.1 Flash Free)
+- **Bước / Feature:** Fix review – A-FR02 G5
+- **Prompt:**
+  > Generate – A-FR02 G5: fix các finding trong docs/review/A-FR02.md.
+  > 1. Đọc finding high/medium. Fix đúng vấn đề, không sửa expected, không xóa case fail, không skip.
+  > 2. Nếu finding là "expected sai": đối chiếu lại SRS; nếu SRS mơ hồ, ghi GIẢ ĐỊNH vào test design, không tự đổi expected.
+  > 3. Nếu finding là selector/wait: thay bằng role/label/text/web-first assertion; bỏ waitForTimeout không cần thiết.
+  > 4. Nếu finding là coverage: thêm case vào spec + data, giữ ≥12 case.
+  > 5. Chạy lại: npx playwright test tests/23120190_A-FR02-login.spec.ts --project=chromium --reporter=line. Cập nhật docs/execution/A-FR02-debug.md.
+  > 6. Ghi lại finding nào đã fix, finding nào giữ nguyên kèm lý do.
+  > Xong khi: high/medium fix xong hoặc documented; spec vẫn ≥12 case automated; không lỗi kỹ thuật; không sửa report.
+- **AI output:**
+  > - Fix AF-01..AF-05: bỏ timeout 2s/catch null, thêm `LoginPage.logout()` cho A13, A12 đọc `input.value`, A06 chờ 33s, dùng `expected.fieldType`.
+  > - AF-06 (dọn user API) giữ nguyên, ghi lý do trong debug log.
+  > - Chạy lại Chromium: 9 pass / 5 fail (A03, A06, A07, A12, A13) — vẫn là bug thật. A13 dừng ở lần đúng đầu vì SUT khóa sau 2 lần sai (bộ đếm +2, khóa 180s).
+- **Human review:** _(để trống – sinh viên tự điền)_
+
+---
+
+## #13 – 2026-12-13 17:50 (giờ VN)
+- **AI tool:** OpenCode (DeepSeek V4.1 Flash Free)
+- **Bước / Feature:** Fix review – B-FR07 G5
+- **Prompt:**
+  > Generate – B-FR07 G5: fix các finding trong docs/review/B-FR07.md.
+  > 1. Đọc finding high/medium. Fix đúng vấn đề, không sửa expected, không xóa case fail, không skip.
+  > 2. Nếu finding là "expected sai": đối chiếu lại SRS; nếu SRS mơ hồ, ghi GIẢ ĐỊNH vào test design, không tự đổi expected.
+  > 3. Nếu finding là selector/wait: thay bằng role/label/text/web-first assertion; bỏ waitForTimeout không cần thiết.
+  > 4. Nếu finding là coverage: thêm case vào spec + data, giữ ≥12 case.
+  > 5. Chạy lại: npx playwright test tests/23120190_B-FR07-cart.spec.ts --project=chromium --reporter=line. Cập nhật docs/execution/B-FR07-debug.md.
+  > 6. Ghi lại finding nào đã fix, finding nào giữ nguyên kèm lý do.
+  > Xong khi: high/medium fix xong hoặc documented; spec vẫn ≥12 case automated; không lỗi kỹ thuật; không sửa report.
+- **AI output:**
+  > - Fix BF-01..BF-06: B06 click thật nút `-`; B13 loop 0/-1/1.5, bỏ oracle `min/step`; B02 chấp nhận toast/badge/nút; B03 soft assert giữ evidence; B09/B10 chờ dialog tường minh; B12 scope badge vào link giỏ.
+  > - Chạy lại Chromium: 1 pass / 13 fail (chỉ B07 pass). B13 phát hiện SUT nhận quantity 0 và tạo dòng `0 ₫`; B06 xác nhận không có nút `-`; B09/B10 xác nhận không có dialog.
+- **Human review:** _(để trống – sinh viên tự điền)_
+
+---
+
+## #14 – 2026-12-13 17:50 (giờ VN)
+- **AI tool:** OpenCode (DeepSeek V4.1 Flash Free)
+- **Bước / Feature:** Fix review – C-FR14 G5
+- **Prompt:**
+  > Generate – C-FR14 G5: fix các finding trong docs/review/C-FR14.md.
+  > 1. Đọc finding high/medium. Fix đúng vấn đề, không sửa expected, không xóa case fail, không skip.
+  > 2. Nếu finding là "expected sai": đối chiếu lại SRS; nếu SRS mơ hồ, ghi GIẢ ĐỊNH vào test design, không tự đổi expected.
+  > 3. Nếu finding là selector/wait: thay bằng role/label/text/web-first assertion; bỏ waitForTimeout không cần thiết.
+  > 4. Nếu finding là coverage: thêm case vào spec + data, giữ ≥12 case.
+  > 5. Chạy lại: npx playwright test tests/23120190_C-FR14-category.spec.ts --project=chromium --reporter=line. Cập nhật docs/execution/C-FR14-debug.md.
+  > 6. Ghi lại finding nào đã fix, finding nào giữ nguyên kèm lý do.
+  > Xong khi: high/medium fix xong hoặc documented; spec vẫn ≥12 case automated; không lỗi kỹ thuật; không sửa report.
+- **AI output:**
+  > - Fix CF-01..CF-04, CF-06: C10 bỏ oracle alert text; C13 observation dùng annotation; C11 kiểm response users/orders + DOM + bỏ `if` bảo mật; C05/C06 timeout 10s.
+  > - CF-05 (3 dòng seed) giữ nguyên, official run phải reseed DB.
+  > - Chạy lại Chromium: 11 pass / 3 fail (C05, C06, C11). C11 phát hiện `/api/admin/users` và `/api/admin/orders` trả 200 với token user.
+- **Human review:** _(để trống – sinh viên tự điền)_
+
+---
+
 <!-- Entry mới thêm bên dưới -->

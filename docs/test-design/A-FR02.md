@@ -138,9 +138,9 @@
 - **Mục đích:** Kiểm trường password được che.
 - **Precondition:** Không.
 - **Data:** `password = Qa1234!x`.
-- **Steps:** Nhập password → kiểm type và text trên trang.
-- **Expected UI:** Input `type="password"`; chuỗi password không xuất hiện trong body text.
-- **Assertion pattern:** `toHaveAttribute('type','password')`, `expect(page.getByText(password)).toHaveCount(0)`.
+- **Steps:** Nhập password → kiểm `type` và `value` của input trong DOM.
+- **Expected UI:** Input `type="password"`; không có input `type=text` chứa đúng chuỗi password.
+- **Assertion pattern:** `toHaveAttribute('type','password')`; `evaluateAll` đọc `input.value`; `getByText(password)` chỉ là kiểm tra phụ (không đọc được value).
 - **Automatable:** Có.
 
 ### A13 – Edge – Đăng nhập đúng reset bộ đếm

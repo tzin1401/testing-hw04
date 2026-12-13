@@ -152,8 +152,9 @@
 - **Precondition:** Ở `/product/1`.
 - **Data:** các giá trị `0`, `-1`, `1.5`.
 - **Steps:** Với từng giá trị: fill input → click thêm → kiểm giỏ.
-- **Expected UI:** Input có `min="1"`, `step="1"`; giá trị không hợp lệ bị chặn/clamp; không có dòng quantity 0/âm/thập phân.
-- **Assertion pattern:** `toHaveAttribute('min','1')`, `toHaveAttribute('step','1')`, `expect.poll(quantity).toBeGreaterThanOrEqual(1)`.
+- **Expected UI:** Số lượng `< 1` hoặc không nguyên bị chặn/clamp (HTML5 `min/step` **hoặc** JS); không có dòng quantity 0/âm/thập phân.
+- **Assertion pattern:** đọc `validity.valid` của input; `expect.soft(quantities.every(v => Number.isInteger(v) && v >= 1)).toBe(true)`.
+- **GIẢ ĐỊNH:** SRS FR-06 chỉ yêu cầu “số nguyên dương, tối thiểu 1”, không quy định cách chặn, nên không dùng `min/step` làm oracle cứng.
 - **Automatable:** Có.
 
 ### B14 – Positive – Tiêu đề cột đúng SRS

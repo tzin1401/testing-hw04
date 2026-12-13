@@ -9,6 +9,9 @@ test-results/
 playwright-report/
 blob-report/
 
+# Log server do scripts/reset_sut.sh sinh
+logs/
+
 # File môi trường
 .env
 .env.*

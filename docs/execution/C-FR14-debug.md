@@ -41,3 +41,21 @@ C01, C02, C03, C04, C07, C08, C09, C10, C12, C13, C14.
 ## 5. Kết luận
 
 Spec chạy hết 14 case, không lỗi cú pháp. 3 fail là bug thật (validate tên + phân quyền admin). C07/C13 là observation, không tính oracle chặt. Đủ điều kiện chuyển G4.
+
+## 6. G5 – sau khi fix review (2026-12-13)
+
+Lệnh: `npx playwright test tests/23120190_C-FR14-category.spec.ts --project=chromium --reporter=line`
+Kết quả: **11 pass / 3 fail** (C05, C06, C11), ~1,1 phút. Không đổi expected, không skip.
+
+| Finding | Đã làm | Trạng thái |
+|---|---|---|
+| CF-01 | C10 bỏ oracle text dialog; chấp nhận dialog/inline/redirect, oracle chính là không có heading/bảng admin. Dialog chờ tối đa 5 giây thay vì 30 giây | Fixed |
+| CF-02 | C13 bỏ hard assert `toHaveCount(1)`, chỉ ghi annotation độ dài tên và số dòng; oracle còn lại là trang không crash | Fixed |
+| CF-03 | C11 chờ response `/api/admin/users` + `/api/admin/orders`, assert status `>= 400`, assert không có heading/sidebar admin, kiểm thêm tab Người dùng/Danh mục nếu SUT vẫn render | Fixed |
+| CF-04 | C11 bỏ `if` cho heading/sidebar; các assert bảo mật luôn chạy, chỉ dùng `if` để thu thập thêm evidence | Fixed |
+| CF-05 | Vẫn hard-assert 3 dòng seed; official run phải reseed DB (ghi trong review) | Giữ nguyên (Low) |
+| CF-06 | C05/C06 nâng timeout chờ bảng từ 5 lên 10 giây | Fixed |
+
+Kết quả mới đáng chú ý:
+- C11: `GET /api/admin/users` và `GET /api/admin/orders` trả **200** khi dùng token user thường → fail đúng bug phân quyền SEC/FR-12. Trước G5 test chỉ kiểm bảng danh mục nên bằng chứng yếu hơn.
+- C05/C06: SUT vẫn cho tạo danh mục tên rỗng/toàn khoảng trắng → fail đúng bug FR-14.

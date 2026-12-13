@@ -141,4 +141,138 @@ Sinh viên 23120190. Quy tắc ghi: xem [`agent.md`](../agent.md) mục 1.
 
 ---
 
+## #5 – 2026-12-13 16:25 (giờ VN)
+- **AI tool:** OpenCode (DeepSeek V4.1 Flash Free)
+- **Bước / Feature:** Generate – G2 (data JSON cho 3 feature)
+- **Prompt:**
+  > Generate – G2: tạo data-driven JSON cho 3 feature từ docs/test-design/.
+  > Tạo:
+  > - data/A-FR02.cases.json
+  > - data/B-FR07.cases.json
+  > - data/C-FR14.cases.json
+  > Schema chung:
+  > {
+  >   "feature": "<A-FR02|B-FR07|C-FR14>",
+  >   "cases": [
+  >     {
+  >       "id": "<ID>",
+  >       "title": "<mô tả ngắn>",
+  >       "type": "positive|negative|edge",
+  >       "requirement": "FR-xx",
+  >       "data": { ... input ... },
+  >       "expected": {
+  >         "url": "...", "visibleText": "...", "count": 0,
+  >         "value": "...", "message": "...", "assertion": "url|text|count|value|soft|poll"
+  >       }
+  >     }
+  >   ]
+  > }
+  > Quy tắc:
+  > - Mọi input/expected lấy từ docs/test-design, không tự thêm case mới.
+  > - Dùng placeholder {unique} cho email/tên category; không hardcode timestamp.
+  > - Không đưa token/password seed vào JSON nếu không cần; helper đọc từ biến môi trường.
+  > - Mỗi feature ≥12 case; tổng ≥36.
+  > - Đảm bảo có đủ ít nhất 3 assertion pattern trong toàn suite (url, text/visible, count/value, soft/poll).
+  > - Không hardcode test data trong spec; spec chỉ đọc JSON.
+  > Kiểm tra bằng node -e "JSON.parse(require('fs').readFileSync(...))" cho cả 3 file.
+  > Xong khi: 3 file JSON hợp lệ, số case khớp test design, có đủ 3 assertion pattern.
+- **AI output:**
+  > - Tạo 3 file: `data/A-FR02.cases.json` (14 case), `data/B-FR07.cases.json` (14), `data/C-FR14.cases.json` (14) — tổng 42 case, khớp test design.
+  > - Schema có `feature`, `cases`, `id`, `title`, `type`, `requirement`, `data`, `expected`; thêm `requirementRef` để trace về A-R/B-R/C-R.
+  > - Dùng `{unique}` cho email/category; không chứa mật khẩu seed (admin/user dùng `account` để helper đọc env).
+  > - Assertion pattern toàn suite: `url, text, count, value, soft, poll`.
+  > - Đã validate cả 3 file bằng `JSON.parse`; không thiếu field, không trùng ID, không sai type.
+  > - Không sinh code Playwright, không hardcode test data trong spec.
+- **Human review:** _(để trống – sinh viên tự điền)_
+
+---
+
+## #6 – 2026-12-13 16:51 (giờ VN)
+- **AI tool:** OpenCode (DeepSeek V4.1 Flash Free)
+- **Bước / Feature:** Generate – A-FR02 G3 (Playwright spec Login/lockout)
+- **Prompt:**
+  > Generate – A-FR02 G3: sinh Playwright spec + page object cho Login/lockout.
+  > Input: docs/test-design/A-FR02.md, data/A-FR02.cases.json, docs/recon.md.
+  > Tạo:
+  > - tests/23120190_A-FR02-login.spec.ts
+  > - pages/LoginPage.ts
+  > - fixtures/runInfo.ts (nếu chưa có)
+  > Yêu cầu:
+  > - TypeScript, @playwright/test. Đọc JSON bằng fs; loop cases; không hardcode test data.
+  > - Selector ưu tiên role/label/placeholder/text; tránh CSS class/nth-child. Nếu buộc dùng, comment lý do.
+  > - Web-first assertion; không waitForTimeout trừ test chờ khóa 30s (dùng test.setTimeout(60000)).
+  > - Dùng ≥3 assertion pattern: expect(page).toHaveURL, expect(locator).toHaveText/toBeVisible, expect(locator).toHaveAttribute/toHaveValue, expect.soft.
+  > - Mỗi test độc lập: tạo user mới qua API helper với email unique; context mới; xóa localStorage trước test.
+  > - Không sửa expected cho khớp SUT. Test fail là evidence.
+  > - Chạy thử: npx playwright test tests/23120190_A-FR02-login.spec.ts --project=chromium --reporter=line. Chỉ sửa lỗi kỹ thuật (selector sai, timeout, import); không sửa expected, không skip.
+  > - Ghi docs/execution/A-FR02-debug.md: số test, pass/fail, lỗi, screenshot nếu có. Không tạo HTML report.
+  > Xong khi: spec chạy hết case trên chromium, không lỗi cú pháp; debug log có pass/fail; data không nằm trong spec.
+- **AI output:**
+  > - Tạo `tests/23120190_A-FR02-login.spec.ts` (14 case đọc từ JSON), `pages/LoginPage.ts`, `fixtures/runInfo.ts` (annotation `Run by: 23120190` + `Run at` ISO).
+  > - Thêm helper dùng chung: `helpers/data.ts` (`loadCases`, `withUnique`, `uniqueToken`), `helpers/api.ts` (register/login), `playwright.config.ts` (3 project Chromium/Firefox/WebKit).
+  > - Selector: `form input` theo thứ tự + `getByRole('button', { name: 'Sign In' })`; comment lý do label không gắn `htmlFor`.
+  > - Assertion: `toHaveURL`, `toContainText/toBeVisible`, `toHaveAttribute`, `toHaveCount`, `expect.soft`; không `waitForTimeout` trừ A06 chờ 31 giây.
+  > - Chạy Chromium: **9 pass / 5 fail** (A03, A06, A07, A12, A13). Không sửa expected, không skip; 5 fail là bug SUT (bộ đếm +2, khóa 180s, `type=text`, không reset counter).
+  > - Ghi `docs/execution/A-FR02-debug.md`; không tạo HTML report, không sửa `reports/`.
+- **Human review:** _(để trống – sinh viên tự điền)_
+
+---
+
+## #7 – 2026-12-13 16:51 (giờ VN)
+- **AI tool:** OpenCode (DeepSeek V4.1 Flash Free)
+- **Bước / Feature:** Generate – B-FR07 G3 (Playwright spec Giỏ hàng)
+- **Prompt:**
+  > Generate – B-FR07 G3: sinh Playwright spec + page object cho Giỏ hàng.
+  > Input: docs/test-design/B-FR07.md, data/B-FR07.cases.json, docs/recon.md.
+  > Tạo:
+  > - tests/23120190_B-FR07-cart.spec.ts
+  > - pages/CartPage.ts
+  > Yêu cầu:
+  > - TypeScript, @playwright/test. Đọc JSON; loop cases; không hardcode test data.
+  > - Selector ưu tiên role/label/text; bảng giỏ dùng row theo tên sản phẩm, không dùng nth-child mơ hồ.
+  > - Web-first assertion; không waitForTimeout. Dùng ≥3 pattern: toHaveURL, toHaveText/toBeVisible, toHaveCount/toHaveValue, expect.soft.
+  > - Mỗi test độc lập: context mới; login user qua UI hoặc helper; giỏ bắt đầu rỗng; không dùng chung state.
+  > - Test đúng expected SRS, kể cả khi SUT thiếu nút +/- hoặc dialog xác nhận. Không hạ expected.
+  > - Chạy thử: npx playwright test tests/23120190_B-FR07-cart.spec.ts --project=chromium --reporter=line. Chỉ sửa lỗi kỹ thuật; không sửa expected, không skip.
+  > - Ghi docs/execution/B-FR07-debug.md: số test, pass/fail, lỗi, screenshot nếu có. Không tạo HTML report.
+  > Xong khi: spec chạy hết case trên chromium, không lỗi cú pháp; debug log có pass/fail; data không nằm trong spec.
+- **AI output:**
+  > - Tạo `tests/23120190_B-FR07-cart.spec.ts` (14 case từ JSON), `pages/CartPage.ts`.
+  > - Điều hướng SPA (link header/logo), không reload; helper `addUntilFeedback()` click tối đa 2 lần và chờ nút reset; B02 click đúng 1 lần để lộ bug nuốt click.
+  > - Assertion: `toHaveURL`, `toContainText`, `toHaveCount`, `toHaveAttribute`, `expect.soft`, `expect.poll`; B09/B10 bắt `dialog` event.
+  > - Chạy Chromium: **1 pass / 13 fail** (chỉ B07 pass). Các fail khớp recon: thiếu hình minh họa, nuốt click đầu, không merge, không +/- , không dialog, sai nhãn tổng, sai link, không badge, không validate quantity, sai tiêu đề `Giá`.
+  > - Không sửa expected, không skip; ghi `docs/execution/B-FR07-debug.md`; không tạo HTML report.
+- **Human review:** _(để trống – sinh viên tự điền)_
+
+---
+
+## #8 – 2026-12-13 16:51 (giờ VN)
+- **AI tool:** OpenCode (DeepSeek V4.1 Flash Free)
+- **Bước / Feature:** Generate – C-FR14 G3 (Playwright spec Quản lý danh mục)
+- **Prompt:**
+  > Generate – C-FR14 G3: sinh Playwright spec + page object cho Quản lý danh mục.
+  > Input: docs/test-design/C-FR14.md, data/C-FR14.cases.json, docs/recon.md.
+  > Tạo:
+  > - tests/23120190_C-FR14-category.spec.ts
+  > - pages/AdminCategoryPage.ts
+  > Yêu cầu:
+  > - TypeScript, @playwright/test. Đọc JSON; loop cases; không hardcode test data.
+  > - Selector ưu tiên role/placeholder/text; tab Danh mục, input "Tên danh mục mới", nút "Thêm mới", bảng ID/Tên.
+  > - Web-first assertion; không waitForTimeout. Dùng ≥3 pattern: toHaveURL, toHaveText/toBeVisible, toHaveCount/toContainText, expect.soft.
+  > - Mỗi test độc lập: admin login; category name unique; cleanup category đã tạo trong afterEach/finally; không xóa seed category.
+  > - Test đúng expected SRS, kể cả khi SUT cho tạo tên rỗng. Không hạ expected.
+  > - Chạy thử: npx playwright test tests/23120190_C-FR14-category.spec.ts --project=chromium --reporter=line. Chỉ sửa lỗi kỹ thuật; không sửa expected, không skip.
+  > - Ghi docs/execution/C-FR14-debug.md: số test, pass/fail, lỗi, screenshot nếu có. Không tạo HTML report.
+  > Xong khi: spec chạy hết case trên chromium, không lỗi cú pháp; debug log có pass/fail; data không nằm trong spec.
+- **AI output:**
+  > - Tạo `tests/23120190_C-FR14-category.spec.ts` (14 case từ JSON), `pages/AdminCategoryPage.ts`.
+  > - Cleanup 2 lớp: `beforeEach` xóa category rác của test cũ, `afterEach` xóa mọi ID mới so với baseline qua API; không đụng 3 seed.
+  > - C07/C13 ghi kết quả observation vào annotation; C11 dùng `addInitScript` gán user JWT vào `adminToken`.
+  > - Chạy Chromium: **11 pass / 3 fail** (C05, C06, C11). Fail đúng bug: tạo tên rỗng/whitespace, user token đọc được dữ liệu admin.
+  > - Sửa lỗi kỹ thuật: mở lại tab sau reload, chờ dòng A trước khi thêm B, đếm `before` thay vì delta -1.
+  > - Ghi `docs/execution/C-FR14-debug.md`; không tạo HTML report.
+- **Human review:** _(để trống – sinh viên tự điền)_
+
+---
+
 <!-- Entry mới thêm bên dưới -->

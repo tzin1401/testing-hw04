@@ -275,4 +275,87 @@ Sinh viên 23120190. Quy tắc ghi: xem [`agent.md`](../agent.md) mục 1.
 
 ---
 
+## #9 – 2026-12-13 16:57 (giờ VN)
+- **AI tool:** OpenCode (DeepSeek V4.1 Flash Free)
+- **Bước / Feature:** Review – A-FR02 G4 (audit độc lập spec Login/lockout)
+- **Prompt:**
+  > Generate – A-FR02 G4: audit độc lập spec Login/lockout.
+  > Đọc eshop-sut/README.md (FR-02, FR-22, FR-24, SEC), docs/test-design/A-FR02.md, data/A-FR02.cases.json, tests/23120190_A-FR02-login.spec.ts, pages/LoginPage.ts, docs/execution/A-FR02-debug.md.
+  > Kiểm tra:
+  > 1. Coverage: đủ ≥12 case, phủ hết checklist trong test design; case nào thiếu.
+  > 2. Selector: CSS class/nth-child/text mơ hồ; đề xuất selector ổn định.
+  > 3. Assertion: yếu/thiếu; chỉ check URL; không check message/field type/counter; đủ 3 pattern chưa.
+  > 4. Wait: waitForTimeout, race, lockout 30s có đúng không.
+  > 5. Data-driven: data hardcode trong spec, dùng chung state, test phụ thuộc thứ tự.
+  > 6. Expected: có bị sửa theo SUT không; case nào bị skip/nuốt lỗi.
+  > 7. Browser: chỉ chạy Chromium, API không tương thích Firefox/WebKit.
+  > 8. Cleanup/isolation: user mới, localStorage, context.
+  > Append docs/review/A-FR02.md: bảng ID | severity | vấn đề | bằng chứng (file:line) | vì sao AI bỏ sót | cách sửa.
+  > Chỉ ghi vấn đề có bằng chứng; nếu không có, ghi "không phát hiện". Không sửa code.
+  > Xong khi: bảng có finding high/medium; kết luận ĐẠT/CHƯA ĐẠT để chạy official.
+- **AI output:**
+  > - Tạo `docs/review/A-FR02.md`: 3 Medium + 3 Low, kết luận **CHƯA ĐẠT**.
+  > - Medium: `loginResponse` timeout 2s + catch null (race); A13 dùng `page.goto('/login')` khi đang đăng nhập thay vì logout; A12 kiểm plaintext bằng `getByText` nên không thấy `input.value`.
+  > - Low: A06 chờ 31s chỉ dư 1s; A12 hardcode `password` thay vì `expected.fieldType`; user test không được dọn.
+  > - Coverage 14/14, expected không bị hạ, 5 fail giữ nguyên. Không sửa code, không tạo report.
+- **Human review:** _(để trống – sinh viên tự điền)_
+
+---
+
+## #10 – 2026-12-13 16:57 (giờ VN)
+- **AI tool:** OpenCode (DeepSeek V4.1 Flash Free)
+- **Bước / Feature:** Review – B-FR07 G4 (audit độc lập spec Giỏ hàng)
+- **Prompt:**
+  > Generate – B-FR07 G4: audit độc lập spec Giỏ hàng.
+  > Đọc eshop-sut/README.md (FR-07, FR-06, FR-23, FR-24), docs/test-design/B-FR07.md, data/B-FR07.cases.json, tests/23120190_B-FR07-cart.spec.ts, pages/CartPage.ts, docs/execution/B-FR07-debug.md.
+  > Kiểm tra:
+  > 1. Coverage: đủ ≥12 case; có đủ empty cart, add, same-product merge, +/- , remove/confirm, total, label, badge, continue shopping, quantity edge.
+  > 2. Selector: row theo text có ổn định không; nth-child/CSS class; dialog/alert.
+  > 3. Assertion: giá/tổng/quantity có check số thật không; chỉ check visible; đủ 3 pattern chưa.
+  > 4. Wait: waitForTimeout, race sau click, dialog.
+  > 5. Data-driven: data hardcode, dùng chung giỏ, test phụ thuộc thứ tự.
+  > 6. Expected: có bị hạ theo SUT (ví dụ bỏ qua thiếu nút/dialog) không.
+  > 7. Browser: localStorage/alert/dialog khác nhau giữa browser.
+  > 8. Cleanup/isolation: context mới, giỏ rỗng, login.
+  > Append docs/review/B-FR07.md: bảng ID | severity | vấn đề | bằng chứng (file:line) | vì sao AI bỏ sót | cách sửa.
+  > Chỉ ghi vấn đề có bằng chứng; không sửa code.
+  > Xong khi: bảng có finding high/medium; kết luận ĐẠT/CHƯA ĐẠT.
+- **AI output:**
+  > - Tạo `docs/review/B-FR07.md`: 2 High + 2 Medium + 2 Low, kết luận **CHƯA ĐẠT**.
+  > - High: B06 dùng `click({ trial: true })` nên không thực sự bấm nút `-`; B13 biến `min/step` thành oracle cứng và bỏ qua `invalidQuantities`.
+  > - Medium: B02 chỉ nhận feedback nút `Đã thêm` (SRS cho phép toast/badge); B03 hard-assert số dòng nên mất evidence quantity/thành tiền.
+  > - Low: đọc `dialogSeen` ngay sau click; badge B12 dùng locator quá rộng.
+  > - Coverage 14/14, không hạ expected, 13 fail giữ nguyên. Không sửa code, không tạo report.
+- **Human review:** _(để trống – sinh viên tự điền)_
+
+---
+
+## #11 – 2026-12-13 16:57 (giờ VN)
+- **AI tool:** OpenCode (DeepSeek V4.1 Flash Free)
+- **Bước / Feature:** Review – C-FR14 G4 (audit độc lập spec Quản lý danh mục)
+- **Prompt:**
+  > Generate – C-FR14 G4: audit độc lập spec Quản lý danh mục.
+  > Đọc eshop-sut/README.md (FR-14, FR-12, FR-22, SEC-02..04), docs/test-design/C-FR14.md, data/C-FR14.cases.json, tests/23120190_C-FR14-category.spec.ts, pages/AdminCategoryPage.ts, docs/execution/C-FR14-debug.md.
+  > Kiểm tra:
+  > 1. Coverage: đủ ≥12 case; add/view/delete, empty name, whitespace, duplicate observation, access control, XSS/escape, reload.
+  > 2. Selector: tab/input/button/table; text trùng; nth-child.
+  > 3. Assertion: có check row mới, count, tên, lỗi; chỉ check URL; đủ 3 pattern chưa.
+  > 4. Wait: waitForTimeout, race sau submit, alert.
+  > 5. Data-driven: data hardcode, category name trùng, cleanup.
+  > 6. Expected: có bị sửa theo SUT (ví dụ chấp nhận tên rỗng) không.
+  > 7. Access control: user thường, direct route, API qua UI.
+  > 8. Cleanup/isolation: xóa đúng category test, không xóa seed.
+  > Append docs/review/C-FR14.md: bảng ID | severity | vấn đề | bằng chứng (file:line) | vì sao AI bỏ sót | cách sửa.
+  > Chỉ ghi vấn đề có bằng chứng; không sửa code.
+  > Xong khi: bảng có finding high/medium; kết luận ĐẠT/CHƯA ĐẠT.
+- **AI output:**
+  > - Tạo `docs/review/C-FR14.md`: 2 High + 2 Medium + 2 Low, kết luận **CHƯA ĐẠT**.
+  > - High: C10 lấy alert `Bạn không phải là admin!` từ recon làm oracle (SRS chỉ yêu cầu admin-only); C13 observation nhưng hard-assert `toHaveCount(1)`.
+  > - Medium: C11 không kiểm users/orders bị lộ; C11 đặt assertion bảng danh mục trong `if` nên có thể bỏ qua.
+  > - Low: C01/C02 phụ thuộc đúng 3 dòng seed; C05/C06 timeout 5s.
+  > - Coverage 14/14, cleanup qua API không xóa seed, 3 fail giữ nguyên. Không sửa code, không tạo report.
+- **Human review:** _(để trống – sinh viên tự điền)_
+
+---
+
 <!-- Entry mới thêm bên dưới -->
